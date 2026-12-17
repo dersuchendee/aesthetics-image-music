@@ -3,7 +3,7 @@
 graph/clean_kg.py removes the old title-only song nodes that the wiki's music sections do not list
 again (clean_report.json, music.old_songs_no_longer_listed_list). For each one and its aesthetic,
 this looks at the page's current wikitext and at the earlier scrape the published KG was built
-from (~/aestheticswork/aesthetics_dataset_enriched.csv):
+from (data/kg/aesthetics_dataset_enriched.csv, from the published KG's build; not included):
 
   page deleted                    the page is no longer on the wiki
   removed from the page           in the earlier scrape's music section, not on the page now
@@ -25,7 +25,7 @@ from extract_wiki import DATA, MUSIC_HEADING, NOT_MUSIC, pages, sections, wikite
 from match_musicbrainz import norm, squash
 
 REPORT = os.path.join(DATA, "..", "kg", "clean_report.json")
-SCRAPE = os.path.expanduser("~/aestheticswork/aesthetics_dataset_enriched.csv")
+SCRAPE = os.path.join(DATA, "..", "kg", "aesthetics_dataset_enriched.csv")
 
 
 def key(s):

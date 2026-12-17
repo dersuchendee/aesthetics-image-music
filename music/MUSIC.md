@@ -83,7 +83,7 @@ playlists, artists, bands, musicians, singers, DJs, producers or soundtracks
   (`wikitext/renamed.json`); it has no music section, nor had it in the earlier scrape.
 
 Their music is dropped (decided 17 November 2026): the earlier scrape
-(`~/aestheticswork/aesthetics_dataset_enriched.csv`) still had it, but a page the wiki
+(`aesthetics_dataset_enriched.csv`, from the published KG's build) still had it, but a page the wiki
 removed no longer vouches for its songs. The deleted aesthetics also touch the datasets: Racing is one of the 50 Are.na
 aesthetics, and 9 deleted ones have Commons images (108 images: Anarcho-Punk, Bro
 Culture, Business Casual, Emo Rap, Equestrian, Flamenco, Furry, Reggae, Urban Fantasy).

@@ -5,7 +5,7 @@ images can be linked to aesthetics through their colours: the dominant colours o
 an image are matched to KG colours, and the RDF2Vec vectors of those colours point
 to the nearest aesthetics.
 
-Everything here is local: the published KG (Zenodo, CNR endpoint) and the published
+Everything here is local: the published KG (Zenodo and its SPARQL endpoint) and the published
 Vibe Ontology are unchanged.
 
 ## The problem
@@ -117,7 +117,7 @@ palette member is a typed node. Tests: `tests/test_clean_kg.py::test_apply_colou
 ## Still open
 
 - The ontology draft is not in the published Vibe Ontology yet.
-- The RML mapping (`~/aestheticswork/mapping.rml.ttl`) still writes most terms in
+- The RML mapping of the published KG (`mapping.rml.ttl`) still writes most terms in
   the old `aesthetics-kg/ontology/` namespace and the dimensions as strings; the
   live endpoint has the same string dimensions. Both are for the KG rebuild.
 - The RDF2Vec embeddings in `graph/embeddings/` were trained on the KG before these

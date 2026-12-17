@@ -4,7 +4,7 @@ Which motifs an image can show (20 November 2026), so that the object detector i
 only prompted with things it can find, and the image methods (M1) link detected
 objects to aesthetics through the graph.
 
-Everything here is local: the published KG (Zenodo, CNR endpoint) and the published
+Everything here is local: the published KG (Zenodo and its SPARQL endpoint) and the published
 Vibe Ontology are unchanged.
 
 ## The check
