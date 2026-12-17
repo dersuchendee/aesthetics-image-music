@@ -1,0 +1,1573 @@
+song,rank,aesthetic,is_a_label,concept,contribution
+10 dis|mc lyte,1,bombardier,False,hip hop,0.7529
+10 dis|mc lyte,2,eshay,False,hip hop,0.7529
+10 dis|mc lyte,3,flaite,False,hip hop,0.7529
+1990|soviet soviet,1,gothabilly,False,slow tempo,0.4079
+1990|soviet soviet,1,gothabilly,False,rock,0.3575
+1990|soviet soviet,2,afropunk,False,rock,0.7149
+1990|soviet soviet,3,alternative,False,rock,0.7149
+24hrs|itzy,1,90s-cool,False,minor key,0.4088
+24hrs|itzy,1,90s-cool,False,electronic,0.088
+24hrs|itzy,2,casino,False,minor key,0.1336
+24hrs|itzy,2,casino,False,moderate tempo,0.0933
+24hrs|itzy,2,casino,False,electronic,0.0549
+24hrs|itzy,3,cholombiano,False,danceable,0.3361
+4ever|veronicas,1,afropunk,False,rock,0.7449
+4ever|veronicas,2,alternative,False,rock,0.7449
+4ever|veronicas,3,atompunk,False,rock,0.7449
+7 heures du matin|jacqueline taieb,1,arabfunny,False,pop,0.3537
+7 heures du matin|jacqueline taieb,2,bon-chic-bon-genre,False,pop,0.3537
+7 heures du matin|jacqueline taieb,3,heisei-retro,False,pop,0.3537
+8 now|foodhouse,1,90s-cool,False,minor key,0.4088
+8 now|foodhouse,1,90s-cool,False,electronic,0.0965
+8 now|foodhouse,2,neo-tokyo,False,minor key,0.1405
+8 now|foodhouse,2,neo-tokyo,False,dark timbre,0.0999
+8 now|foodhouse,2,neo-tokyo,False,electronic,0.0909
+8 now|foodhouse,3,casino,False,minor key,0.1336
+8 now|foodhouse,3,casino,False,moderate tempo,0.0933
+8 now|foodhouse,3,casino,False,electronic,0.0602
+99 luftballons|nena,1,after-hours,False,slow tempo,0.4079
+99 luftballons|nena,1,after-hours,False,jazz,-0.0011
+99 luftballons|nena,2,gothabilly,False,slow tempo,0.4079
+99 luftballons|nena,2,gothabilly,False,rock,-0.0366
+99 luftballons|nena,3,tropideco,False,slow tempo,0.4079
+99 luftballons|nena,3,tropideco,False,acoustic,-0.0621
+9pm|atb,1,mlg,False,fast tempo,0.6616
+9pm|atb,2,animecore,False,dance,0.6343
+9pm|atb,3,dizelasi,False,dance,0.6343
+?|20 percent cooler|ken ashcorp,1,animecore,False,dance,0.8036
+?|20 percent cooler|ken ashcorp,2,dizelasi,False,dance,0.8036
+?|20 percent cooler|ken ashcorp,3,gyaruo,False,dance,0.8036
+?|2wicky|hooverphonic,1,mlg,False,fast tempo,0.6616
+?|2wicky|hooverphonic,2,90s-cool,False,minor key,0.4088
+?|2wicky|hooverphonic,2,90s-cool,False,electronic,0.0565
+?|2wicky|hooverphonic,3,2010s-meme-maximalism,False,fast tempo,0.3308
+?|2wicky|hooverphonic,3,2010s-meme-maximalism,False,electronic,0.0962
+?|a d i d a s|korn,1,afropunk,False,rock,0.4181
+?|a d i d a s|korn,2,alternative,False,rock,0.4181
+?|a d i d a s|korn,3,atompunk,False,rock,0.4181
+?|alabama|current joys,1,mlg,False,fast tempo,0.6616
+?|alabama|current joys,2,gutter-punk,False,acoustic,0.659
+?|alabama|current joys,3,prairiecore,False,acoustic,0.659
+?|allison iraheta|just like you,1,mlg,False,fast tempo,0.6616
+?|allison iraheta|just like you,2,arabfunny,False,pop,0.53
+?|allison iraheta|just like you,3,bon-chic-bon-genre,False,pop,0.53
+?|alright|supergrass,1,mlg,False,fast tempo,0.6616
+?|alright|supergrass,2,2-tone,False,fast tempo,0.2529
+?|alright|supergrass,2,2-tone,False,rock,0.122
+?|alright|supergrass,2,2-tone,False,bright timbre,0.0401
+?|alright|supergrass,3,afropunk,False,rock,0.4673
+?|apples in stereo|seems so,1,afropunk,False,rock,0.7931
+?|apples in stereo|seems so,2,alternative,False,rock,0.7931
+?|apples in stereo|seems so,3,atompunk,False,rock,0.7931
+?|bat out of hell|meat loaf,1,mlg,False,fast tempo,0.6616
+?|bat out of hell|meat loaf,2,baroque,False,classical,0.3638
+?|bat out of hell|meat loaf,3,gothic,False,classical,0.3638
+?|birthday massacre|blue,1,mlg,False,fast tempo,0.6616
+?|birthday massacre|blue,2,delicate-sweet,False,instrumental,0.6063
+?|birthday massacre|blue,3,hot-rod,False,instrumental,0.3032
+?|birthday massacre|blue,3,hot-rod,False,rock,0.2689
+?|black box recorder|child psychology,1,mlg,False,fast tempo,0.6616
+?|black box recorder|child psychology,2,delicate-sweet,False,instrumental,0.5256
+?|black box recorder|child psychology,3,tranquil-serenity,False,instrumental,0.2628
+?|black box recorder|child psychology,3,tranquil-serenity,False,relaxed,0.2322
+?|black box recorder|girl singing in the wreckage,1,mlg,False,fast tempo,0.6616
+?|black box recorder|girl singing in the wreckage,2,gutter-punk,False,acoustic,0.5799
+?|black box recorder|girl singing in the wreckage,3,prairiecore,False,acoustic,0.5799
+?|carousel|mr bungle,1,mlg,False,fast tempo,0.6616
+?|carousel|mr bungle,2,delicate-sweet,False,instrumental,0.3902
+?|carousel|mr bungle,3,90s-cool,False,minor key,0.4088
+?|carousel|mr bungle,3,90s-cool,False,electronic,-0.0293
+?|dashboard|modest mouse,1,mlg,False,fast tempo,0.6616
+?|dashboard|modest mouse,2,2-tone,False,fast tempo,0.2529
+?|dashboard|modest mouse,2,2-tone,False,rock,0.0612
+?|dashboard|modest mouse,2,2-tone,False,bright timbre,0.037
+?|dashboard|modest mouse,3,pc-98,False,bright timbre,0.415
+?|end of the world|skeeter davis,1,tropideco,False,slow tempo,0.4079
+?|end of the world|skeeter davis,1,tropideco,False,acoustic,0.3812
+?|end of the world|skeeter davis,2,gutter-punk,False,acoustic,0.7624
+?|end of the world|skeeter davis,3,prairiecore,False,acoustic,0.7624
+?|everything is awesome|tegan and sara,1,mlg,False,fast tempo,0.6616
+?|everything is awesome|tegan and sara,2,tropicalcore,False,fast tempo,0.2205
+?|everything is awesome|tegan and sara,2,tropicalcore,False,pop,0.096
+?|everything is awesome|tegan and sara,2,tropicalcore,False,happy,0.0701
+?|everything is awesome|tegan and sara,3,geo-boho,False,party,0.2119
+?|everything is awesome|tegan and sara,3,geo-boho,False,pop,0.144
+?|franz ferdinand|take me out,1,afropunk,False,rock,0.7983
+?|franz ferdinand|take me out,2,alternative,False,rock,0.7983
+?|franz ferdinand|take me out,3,atompunk,False,rock,0.7983
+?|golden brown|stranglers,1,mlg,False,fast tempo,0.6616
+?|golden brown|stranglers,2,delicate-sweet,False,instrumental,0.4643
+?|golden brown|stranglers,3,tranquil-serenity,False,instrumental,0.2321
+?|golden brown|stranglers,3,tranquil-serenity,False,relaxed,0.1932
+?|grimes and hana|we appreciate power,1,arabfunny,False,pop,0.5315
+?|grimes and hana|we appreciate power,2,bon-chic-bon-genre,False,pop,0.5315
+?|grimes and hana|we appreciate power,3,heisei-retro,False,pop,0.5315
+?|hair of the dog|nazareth,1,cybertwee,False,aggressive,0.3112
+?|hair of the dog|nazareth,1,cybertwee,False,rock,0.1226
+?|hair of the dog|nazareth,2,visual-kei,False,aggressive,0.3112
+?|hair of the dog|nazareth,2,visual-kei,False,rock,0.1226
+?|hair of the dog|nazareth,3,ancient-egypt,False,minor key,0.2112
+?|hair of the dog|nazareth,3,ancient-egypt,False,aggressive,0.1243
+?|hair of the dog|nazareth,3,ancient-egypt,False,moderate tempo,0.0613
+?|happy ending|mika,1,after-hours,False,slow tempo,0.4079
+?|happy ending|mika,1,after-hours,False,jazz,0.0967
+?|happy ending|mika,2,tropideco,False,slow tempo,0.4079
+?|happy ending|mika,2,tropideco,False,acoustic,0.0545
+?|happy ending|mika,3,victorian-goth,False,slow tempo,0.4079
+?|happy ending|mika,3,victorian-goth,False,dark timbre,0.0309
+?|hello kitty|jazmin bean,1,90s-cool,False,minor key,0.4088
+?|hello kitty|jazmin bean,1,90s-cool,False,electronic,-0.0202
+?|hello kitty|jazmin bean,2,futurism,False,vocal,0.3756
+?|hello kitty|jazmin bean,3,guochao,False,vocal,0.1878
+?|hello kitty|jazmin bean,3,guochao,False,pop,0.1674
+?|i cant drive 55|sammy hagar,1,afropunk,False,rock,0.7591
+?|i cant drive 55|sammy hagar,2,alternative,False,rock,0.7591
+?|i cant drive 55|sammy hagar,3,atompunk,False,rock,0.7591
+?|im yours|jason mraz,1,gutter-punk,False,acoustic,0.6902
+?|im yours|jason mraz,2,prairiecore,False,acoustic,0.6902
+?|im yours|jason mraz,3,rustic,False,acoustic,0.6902
+?|king crimson|moon child,1,gutter-punk,False,acoustic,0.7618
+?|king crimson|moon child,2,prairiecore,False,acoustic,0.7618
+?|king crimson|moon child,3,rustic,False,acoustic,0.7618
+?|la grange|zz top,1,mlg,False,fast tempo,0.6616
+?|la grange|zz top,2,delicate-sweet,False,instrumental,0.6071
+?|la grange|zz top,3,nostalgiacore,False,instrumental,0.3036
+?|la grange|zz top,3,nostalgiacore,False,acoustic,0.0557
+?|les claypool|red state girl,1,mlg,False,fast tempo,0.6616
+?|les claypool|red state girl,2,delicate-sweet,False,instrumental,0.4654
+?|les claypool|red state girl,3,90s-cool,False,minor key,0.4088
+?|les claypool|red state girl,3,90s-cool,False,electronic,0.0435
+?|limp bizkit|rollin,1,victorian-goth,False,slow tempo,0.4079
+?|limp bizkit|rollin,1,victorian-goth,False,dark timbre,0.2528
+?|limp bizkit|rollin,2,magician,False,slow tempo,0.2466
+?|limp bizkit|rollin,2,magician,False,minor key,0.1062
+?|limp bizkit|rollin,2,magician,False,party,0.0965
+?|limp bizkit|rollin,3,90s-cool,False,minor key,0.4088
+?|limp bizkit|rollin,3,90s-cool,False,electronic,0.0936
+?|married to the music|shinee,1,futurism,False,vocal,0.3855
+?|married to the music|shinee,2,cholombiano,False,danceable,0.3389
+?|married to the music|shinee,3,guochao,False,vocal,0.1927
+?|married to the music|shinee,3,guochao,False,pop,0.1313
+?|morcheeba|trigger hippie,1,delicate-sweet,False,instrumental,0.563
+?|morcheeba|trigger hippie,2,victorian-goth,False,slow tempo,0.4079
+?|morcheeba|trigger hippie,2,victorian-goth,False,dark timbre,0.0725
+?|morcheeba|trigger hippie,3,lo-fi-art,False,slow tempo,0.2039
+?|morcheeba|trigger hippie,3,lo-fi-art,False,instrumental,0.1408
+?|morcheeba|trigger hippie,3,lo-fi-art,False,relaxed,0.0764
+?|movin on up|primal scream,1,arabfunny,False,pop,0.5345
+?|movin on up|primal scream,2,bon-chic-bon-genre,False,pop,0.5345
+?|movin on up|primal scream,3,heisei-retro,False,pop,0.5345
+?|olodum|vem meu amor,1,gutter-punk,False,acoustic,0.7838
+?|olodum|vem meu amor,2,prairiecore,False,acoustic,0.7838
+?|olodum|vem meu amor,3,rustic,False,acoustic,0.7838
+?|oxxxymiron|полигон,1,victorian-goth,False,slow tempo,0.4079
+?|oxxxymiron|полигон,1,victorian-goth,False,dark timbre,0.2664
+?|oxxxymiron|полигон,2,magician,False,slow tempo,0.2466
+?|oxxxymiron|полигон,2,magician,False,minor key,0.1062
+?|oxxxymiron|полигон,2,magician,False,dark timbre,0.0885
+?|oxxxymiron|полигон,3,90s-cool,False,minor key,0.4088
+?|oxxxymiron|полигон,3,90s-cool,False,electronic,0.0662
+?|royksopp|running to the sea,1,delicate-sweet,False,instrumental,0.5672
+?|royksopp|running to the sea,2,arabfunny,False,pop,0.4739
+?|royksopp|running to the sea,3,bon-chic-bon-genre,False,pop,0.4739
+?|rusted root|send me on my way,1,gutter-punk,False,acoustic,0.6183
+?|rusted root|send me on my way,2,prairiecore,False,acoustic,0.6183
+?|rusted root|send me on my way,3,rustic,False,acoustic,0.6183
+?|shadow zone|static x,1,afropunk,False,rock,0.7708
+?|shadow zone|static x,2,alternative,False,rock,0.7708
+?|shadow zone|static x,3,atompunk,False,rock,0.7708
+?|suzanne vega|toms diner,1,tropideco,False,slow tempo,0.4079
+?|suzanne vega|toms diner,1,tropideco,False,acoustic,0.1788
+?|suzanne vega|toms diner,2,after-hours,False,slow tempo,0.4079
+?|suzanne vega|toms diner,2,after-hours,False,jazz,0.0362
+?|suzanne vega|toms diner,3,dark-academia,False,slow tempo,0.1631
+?|suzanne vega|toms diner,3,dark-academia,False,minor key,0.1158
+?|suzanne vega|toms diner,3,dark-academia,False,vocal,0.0764
+?|that thing you do|wonders,1,mlg,False,fast tempo,0.6616
+?|that thing you do|wonders,2,afropunk,False,rock,0.6216
+?|that thing you do|wonders,3,alternative,False,rock,0.6216
+?|thefatrat|xenogenesis,1,mlg,False,fast tempo,0.6616
+?|thefatrat|xenogenesis,2,animecore,False,dance,0.5933
+?|thefatrat|xenogenesis,3,dizelasi,False,dance,0.5933
+?|thin lizzy|whiskey in the jar,1,gutter-punk,False,acoustic,0.6534
+?|thin lizzy|whiskey in the jar,2,prairiecore,False,acoustic,0.6534
+?|thin lizzy|whiskey in the jar,3,rustic,False,acoustic,0.6534
+a cause des garcons|yelle,1,animecore,False,dance,0.5965
+a cause des garcons|yelle,2,dizelasi,False,dance,0.5965
+a cause des garcons|yelle,3,gyaruo,False,dance,0.5965
+a praieira|chico science and nacao zumbi,1,bombardier,False,hip hop,0.6595
+a praieira|chico science and nacao zumbi,2,eshay,False,hip hop,0.6595
+a praieira|chico science and nacao zumbi,3,flaite,False,hip hop,0.6595
+aint misbehavin|louis armstrong,1,baroque,False,classical,0.8887
+aint misbehavin|louis armstrong,2,gothic,False,classical,0.8887
+aint misbehavin|louis armstrong,3,romanticism,False,classical,0.4444
+aint misbehavin|louis armstrong,3,romanticism,False,instrumental,0.297
+all i want for christmas is you|mariah carey,1,mlg,False,fast tempo,0.6616
+all i want for christmas is you|mariah carey,2,pc-98,False,bright timbre,0.4563
+all i want for christmas is you|mariah carey,3,tropicalcore,False,fast tempo,0.2205
+all i want for christmas is you|mariah carey,3,tropicalcore,False,happy,0.1302
+all i want for christmas is you|mariah carey,3,tropicalcore,False,pop,0.0758
+all the good girls go to hell|billie eilish,1,victorian-goth,False,slow tempo,0.4079
+all the good girls go to hell|billie eilish,1,victorian-goth,False,dark timbre,0.2646
+all the good girls go to hell|billie eilish,2,brazilian-bombshell,False,rhythm and blues,0.6103
+all the good girls go to hell|billie eilish,3,cholo,False,rhythm and blues,0.6103
+all the things she said|t a t u,1,afropunk,False,rock,0.7032
+all the things she said|t a t u,2,alternative,False,rock,0.7032
+all the things she said|t a t u,3,atompunk,False,rock,0.7032
+all you wanted|michelle branch,1,gothabilly,False,slow tempo,0.4079
+all you wanted|michelle branch,1,gothabilly,False,rock,0.3205
+all you wanted|michelle branch,2,afropunk,False,rock,0.641
+all you wanted|michelle branch,3,alternative,False,rock,0.641
+anarchy in the u k|sex pistols,1,afropunk,False,rock,0.7719
+anarchy in the u k|sex pistols,2,alternative,False,rock,0.7719
+anarchy in the u k|sex pistols,3,atompunk,False,rock,0.7719
+anasthasia|t99,1,bombardier,False,hip hop,0.6395
+anasthasia|t99,2,eshay,False,hip hop,0.6395
+anasthasia|t99,3,flaite,False,hip hop,0.6395
+another time|pearls before swine,1,gutter-punk,False,acoustic,0.5988
+another time|pearls before swine,2,prairiecore,False,acoustic,0.5988
+another time|pearls before swine,3,rustic,False,acoustic,0.5988
+are you bored yet|wallows,1,gutter-punk,False,acoustic,0.5667
+are you bored yet|wallows,2,prairiecore,False,acoustic,0.5667
+are you bored yet|wallows,3,rustic,False,acoustic,0.5667
+arms of cicero|sex gang children,1,mlg,False,fast tempo,0.6616
+arms of cicero|sex gang children,2,baroque,False,classical,0.6573
+arms of cicero|sex gang children,3,gothic,False,classical,0.6573
+army of hardcore|neophyte vs stunned guys,1,victorian-goth,False,slow tempo,0.4079
+army of hardcore|neophyte vs stunned guys,1,victorian-goth,False,dark timbre,0.2506
+army of hardcore|neophyte vs stunned guys,2,magician,False,slow tempo,0.2466
+army of hardcore|neophyte vs stunned guys,2,magician,False,minor key,0.1062
+army of hardcore|neophyte vs stunned guys,2,magician,False,party,0.0943
+army of hardcore|neophyte vs stunned guys,3,90s-cool,False,minor key,0.4088
+army of hardcore|neophyte vs stunned guys,3,90s-cool,False,electronic,0.1029
+assassins|geto boys,1,bombardier,False,hip hop,0.7625
+assassins|geto boys,2,eshay,False,hip hop,0.7625
+assassins|geto boys,3,flaite,False,hip hop,0.7625
+atlantis to interzone|klaxons,1,afropunk,False,rock,0.7253
+atlantis to interzone|klaxons,2,alternative,False,rock,0.7253
+atlantis to interzone|klaxons,3,atompunk,False,rock,0.7253
+atomic dog|george clinton,1,pc-98,False,bright timbre,0.4309
+atomic dog|george clinton,2,bombardier,False,hip hop,0.4195
+atomic dog|george clinton,3,eshay,False,hip hop,0.4195
+axemen|heavens to betsy,1,90s-cool,False,minor key,0.4088
+axemen|heavens to betsy,1,90s-cool,False,electronic,-0.0817
+axemen|heavens to betsy,2,cottagegoth,False,dark timbre,0.1706
+axemen|heavens to betsy,2,cottagegoth,False,sad,0.1238
+axemen|heavens to betsy,3,messy-french-girl,False,sad,0.2476
+baby doll|girlicious,1,arabfunny,False,pop,0.6267
+baby doll|girlicious,2,bon-chic-bon-genre,False,pop,0.6267
+baby doll|girlicious,3,heisei-retro,False,pop,0.6267
+baila mi corazon|belanova,1,mlg,False,fast tempo,0.6616
+baila mi corazon|belanova,2,pc-98,False,bright timbre,0.4563
+baila mi corazon|belanova,3,tropicalcore,False,fast tempo,0.2205
+baila mi corazon|belanova,3,tropicalcore,False,pop,0.08
+baila mi corazon|belanova,3,tropicalcore,False,happy,0.0597
+barbara streisand|duck sauce,1,cybertwee,False,aggressive,0.3423
+barbara streisand|duck sauce,1,cybertwee,False,rock,0.2148
+barbara streisand|duck sauce,2,visual-kei,False,aggressive,0.3423
+barbara streisand|duck sauce,2,visual-kei,False,rock,0.2148
+barbara streisand|duck sauce,3,delicate-sweet,False,instrumental,0.4734
+be bop a lula|gene vincent,1,baroque,False,classical,0.8807
+be bop a lula|gene vincent,2,gothic,False,classical,0.8807
+be bop a lula|gene vincent,3,martial-industrial,False,classical,0.4404
+be bop a lula|gene vincent,3,martial-industrial,False,acoustic,0.3633
+beautiful|a g cook,1,mlg,False,fast tempo,0.6616
+beautiful|a g cook,2,delicate-sweet,False,instrumental,0.4929
+beautiful|a g cook,3,pc-98,False,bright timbre,0.3878
+big iron|marty robbins,1,gutter-punk,False,acoustic,0.6894
+big iron|marty robbins,2,prairiecore,False,acoustic,0.6894
+big iron|marty robbins,3,rustic,False,acoustic,0.6894
+bipp|sophie,1,delicate-sweet,False,instrumental,0.6003
+bipp|sophie,2,vaporgoth,False,aggressive,0.2449
+bipp|sophie,2,vaporgoth,False,dark timbre,0.176
+bipp|sophie,2,vaporgoth,False,electronic,0.1155
+bipp|sophie,3,old-web,False,instrumental,0.3002
+bipp|sophie,3,old-web,False,electronic,0.1732
+birdhouse in your soul|they might be giants,1,arabfunny,False,pop,0.5105
+birdhouse in your soul|they might be giants,2,bon-chic-bon-genre,False,pop,0.5105
+birdhouse in your soul|they might be giants,3,heisei-retro,False,pop,0.5105
+bitch|allie x,1,mlg,False,fast tempo,0.6616
+bitch|allie x,2,delicate-sweet,False,instrumental,0.4151
+bitch|allie x,3,2010s-meme-maximalism,False,fast tempo,0.3308
+bitch|allie x,3,2010s-meme-maximalism,False,electronic,0.0239
+bloodeater|mom,1,futurism,False,vocal,0.373
+bloodeater|mom,2,cholombiano,False,danceable,0.3378
+bloodeater|mom,3,kawaii-gamer,False,female voice,0.0994
+bloodeater|mom,3,kawaii-gamer,False,vocal,0.0933
+bloodeater|mom,3,kawaii-gamer,False,electronic,0.0654
+blue suede shoes|carl perkins,1,mlg,False,fast tempo,0.6616
+blue suede shoes|carl perkins,2,pc-98,False,bright timbre,0.3469
+blue suede shoes|carl perkins,3,futurism,False,vocal,0.3399
+born to be alive|patrick hernandez,1,animecore,False,dance,0.6936
+born to be alive|patrick hernandez,2,dizelasi,False,dance,0.6936
+born to be alive|patrick hernandez,3,gyaruo,False,dance,0.6936
+boys|sabrina,1,pc-98,False,bright timbre,0.4215
+boys|sabrina,2,cholombiano,False,danceable,0.3235
+boys|sabrina,3,futurism,False,vocal,0.2972
+break stuff|limp bizkit,1,deathrock,False,aggressive,0.145
+break stuff|limp bizkit,1,deathrock,False,dark timbre,0.1267
+break stuff|limp bizkit,1,deathrock,False,vocal,0.0968
+break stuff|limp bizkit,2,cybertwee,False,aggressive,0.2899
+break stuff|limp bizkit,2,cybertwee,False,rock,0.1151
+break stuff|limp bizkit,3,visual-kei,False,aggressive,0.2899
+break stuff|limp bizkit,3,visual-kei,False,rock,0.1151
+build the robots|dr steel,1,victorian-goth,False,slow tempo,0.4079
+build the robots|dr steel,1,victorian-goth,False,dark timbre,0.2684
+build the robots|dr steel,2,delicate-sweet,False,instrumental,0.5718
+build the robots|dr steel,3,lo-fi-art,False,slow tempo,0.2039
+build the robots|dr steel,3,lo-fi-art,False,instrumental,0.143
+build the robots|dr steel,3,lo-fi-art,False,hip hop,0.1177
+bulletproof|la roux,1,delicate-sweet,False,instrumental,0.5541
+bulletproof|la roux,2,90s-cool,False,minor key,0.4088
+bulletproof|la roux,2,90s-cool,False,electronic,0.1019
+bulletproof|la roux,3,old-web,False,instrumental,0.277
+bulletproof|la roux,3,old-web,False,electronic,0.1732
+bury a friend|billie eilish,1,brazilian-bombshell,False,rhythm and blues,0.6832
+bury a friend|billie eilish,2,cholo,False,rhythm and blues,0.6832
+bury a friend|billie eilish,3,coastal-grandmother,False,rhythm and blues,0.3416
+bury a friend|billie eilish,3,coastal-grandmother,False,relaxed,0.2348
+calcutta|dr bombay,1,mlg,False,fast tempo,0.6616
+calcutta|dr bombay,2,animecore,False,dance,0.6197
+calcutta|dr bombay,3,dizelasi,False,dance,0.6197
+camel by camel|sandy marton,1,delicate-sweet,False,instrumental,0.5706
+camel by camel|sandy marton,2,90s-cool,False,minor key,0.4088
+camel by camel|sandy marton,2,90s-cool,False,electronic,0.0444
+camel by camel|sandy marton,3,pc-98,False,bright timbre,0.4024
+cant help falling in love|elvis presley,1,gutter-punk,False,acoustic,0.7529
+cant help falling in love|elvis presley,2,prairiecore,False,acoustic,0.7529
+cant help falling in love|elvis presley,3,rustic,False,acoustic,0.7529
+carnaval na obra|mundo livre s a,1,90s-cool,False,minor key,0.4088
+carnaval na obra|mundo livre s a,1,90s-cool,False,electronic,0.0248
+carnaval na obra|mundo livre s a,2,arabfunny,False,pop,0.3495
+carnaval na obra|mundo livre s a,3,bon-chic-bon-genre,False,pop,0.3495
+caught a lite sneeze|tori amos,1,mlg,False,fast tempo,0.6616
+caught a lite sneeze|tori amos,2,gutter-punk,False,acoustic,0.5684
+caught a lite sneeze|tori amos,3,prairiecore,False,acoustic,0.5684
+chasing cars|snow patrol,1,messy-french-girl,False,sad,0.4734
+chasing cars|snow patrol,2,xo,False,sad,0.4734
+chasing cars|snow patrol,3,pc-98,False,bright timbre,0.448
+chicago|sufjan stevens,1,gutter-punk,False,acoustic,0.4576
+chicago|sufjan stevens,2,prairiecore,False,acoustic,0.4576
+chicago|sufjan stevens,3,rustic,False,acoustic,0.4576
+chipmunk song|ross bagdasarian,1,mlg,False,fast tempo,0.6616
+chipmunk song|ross bagdasarian,2,brazilian-bombshell,False,rhythm and blues,0.4739
+chipmunk song|ross bagdasarian,3,cholo,False,rhythm and blues,0.4739
+chris chan|popkill,1,afropunk,False,rock,0.7381
+chris chan|popkill,2,alternative,False,rock,0.7381
+chris chan|popkill,3,atompunk,False,rock,0.7381
+clarity|zedd,1,pc-98,False,bright timbre,0.3567
+clarity|zedd,2,arabfunny,False,pop,0.3245
+clarity|zedd,3,bon-chic-bon-genre,False,pop,0.3245
+coco jamboo|mr president,1,90s-cool,False,minor key,0.4088
+coco jamboo|mr president,1,90s-cool,False,electronic,0.0775
+coco jamboo|mr president,2,pc-98,False,bright timbre,0.4312
+coco jamboo|mr president,3,2000s-preppy,False,slow tempo,0.1096
+coco jamboo|mr president,3,2000s-preppy,False,minor key,0.0637
+coco jamboo|mr president,3,2000s-preppy,False,danceable,0.0613
+come alive|chromeo,1,gloomcore,False,relaxed,0.339
+come alive|chromeo,2,signalwave,False,relaxed,0.339
+come alive|chromeo,3,cholombiano,False,danceable,0.333
+come with me|special d,1,animecore,False,dance,0.7944
+come with me|special d,2,dizelasi,False,dance,0.7944
+come with me|special d,3,gyaruo,False,dance,0.7944
+comin back|crystal method,1,delicate-sweet,False,instrumental,0.5965
+comin back|crystal method,2,90s-cool,False,minor key,0.4088
+comin back|crystal method,2,90s-cool,False,electronic,0.0588
+comin back|crystal method,3,indiecraft,False,instrumental,0.2171
+comin back|crystal method,3,indiecraft,False,moderate tempo,0.1917
+comin back|crystal method,3,indiecraft,False,acoustic,-0.0058
+constellations|duster,1,gutter-punk,False,acoustic,0.7605
+constellations|duster,2,prairiecore,False,acoustic,0.7605
+constellations|duster,3,rustic,False,acoustic,0.7605
+counterfeit|limp bizkit,1,victorian-goth,False,slow tempo,0.4079
+counterfeit|limp bizkit,1,victorian-goth,False,dark timbre,0.269
+counterfeit|limp bizkit,2,gothabilly,False,slow tempo,0.4079
+counterfeit|limp bizkit,2,gothabilly,False,rock,0.1548
+counterfeit|limp bizkit,3,after-hours,False,slow tempo,0.4079
+counterfeit|limp bizkit,3,after-hours,False,jazz,-0.0156
+crank it up|hadouken,1,mlg,False,fast tempo,0.6616
+crank it up|hadouken,2,2010s-meme-maximalism,False,fast tempo,0.3308
+crank it up|hadouken,2,2010s-meme-maximalism,False,electronic,0.1366
+crank it up|hadouken,3,tropicalcore,False,fast tempo,0.2205
+crank it up|hadouken,3,tropicalcore,False,pop,0.1527
+crank it up|hadouken,3,tropicalcore,False,happy,0.089
+criminal|fiona apple,1,victorian-goth,False,slow tempo,0.4079
+criminal|fiona apple,1,victorian-goth,False,dark timbre,0.1488
+criminal|fiona apple,2,gothabilly,False,slow tempo,0.4079
+criminal|fiona apple,2,gothabilly,False,rock,0.1462
+criminal|fiona apple,3,tropideco,False,slow tempo,0.4079
+criminal|fiona apple,3,tropideco,False,acoustic,-0.0007
+crush|ethel cain,1,victorian-goth,False,slow tempo,0.4079
+crush|ethel cain,1,victorian-goth,False,dark timbre,0.1103
+crush|ethel cain,2,tropideco,False,slow tempo,0.4079
+crush|ethel cain,2,tropideco,False,acoustic,0.0591
+crush|ethel cain,3,after-hours,False,slow tempo,0.4079
+crush|ethel cain,3,after-hours,False,jazz,-0.0189
+crush|tessa violet,1,mlg,False,fast tempo,0.6616
+crush|tessa violet,2,90s-cool,False,minor key,0.4088
+crush|tessa violet,2,90s-cool,False,electronic,0.0921
+crush|tessa violet,3,2010s-meme-maximalism,False,fast tempo,0.3308
+crush|tessa violet,3,2010s-meme-maximalism,False,electronic,0.1567
+da lama ao caos|chico science and nacao zumbi,1,cybertwee,False,aggressive,0.3539
+da lama ao caos|chico science and nacao zumbi,1,cybertwee,False,rock,0.0848
+da lama ao caos|chico science and nacao zumbi,2,visual-kei,False,aggressive,0.3539
+da lama ao caos|chico science and nacao zumbi,2,visual-kei,False,rock,0.0848
+da lama ao caos|chico science and nacao zumbi,3,90s-cool,False,minor key,0.4088
+da lama ao caos|chico science and nacao zumbi,3,90s-cool,False,electronic,-0.0105
+dance dance dance|casualeers,1,mlg,False,fast tempo,0.6616
+dance dance dance|casualeers,2,pc-98,False,bright timbre,0.4475
+dance dance dance|casualeers,3,tropicalcore,False,fast tempo,0.2205
+dance dance dance|casualeers,3,tropicalcore,False,happy,0.1625
+dance dance dance|casualeers,3,tropicalcore,False,pop,0.0505
+dance dance|fall out boy,1,afropunk,False,rock,0.7719
+dance dance|fall out boy,2,alternative,False,rock,0.7719
+dance dance|fall out boy,3,atompunk,False,rock,0.7719
+dancing on my own|robyn,1,delicate-sweet,False,instrumental,0.4009
+dancing on my own|robyn,2,cholombiano,False,danceable,0.3144
+dancing on my own|robyn,3,indiecraft,False,moderate tempo,0.1917
+dancing on my own|robyn,3,indiecraft,False,instrumental,0.1459
+dancing on my own|robyn,3,indiecraft,False,acoustic,-0.0497
+das boot|u96,1,pc-98,False,bright timbre,0.4427
+das boot|u96,2,delicate-sweet,False,instrumental,0.3512
+das boot|u96,3,animecore,False,dance,0.3311
+destination zululand|king kurt,1,cybertwee,False,aggressive,0.366
+destination zululand|king kurt,1,cybertwee,False,rock,0.3287
+destination zululand|king kurt,2,visual-kei,False,aggressive,0.366
+destination zululand|king kurt,2,visual-kei,False,rock,0.3287
+destination zululand|king kurt,3,afropunk,False,rock,0.6573
+disco computer|trans volta,1,delicate-sweet,False,instrumental,0.6066
+disco computer|trans volta,2,tranquil-serenity,False,instrumental,0.3033
+disco computer|trans volta,2,tranquil-serenity,False,relaxed,0.1879
+disco computer|trans volta,3,indiecraft,False,instrumental,0.2208
+disco computer|trans volta,3,indiecraft,False,moderate tempo,0.1917
+disco computer|trans volta,3,indiecraft,False,acoustic,0.0765
+disco inferno|trammps,1,delicate-sweet,False,instrumental,0.6121
+disco inferno|trammps,2,old-web,False,instrumental,0.3061
+disco inferno|trammps,2,old-web,False,electronic,0.1388
+disco inferno|trammps,3,tranquil-serenity,False,instrumental,0.3061
+disco inferno|trammps,3,tranquil-serenity,False,relaxed,0.1111
+dismemberment song|blue kid,1,pc-98,False,bright timbre,0.3878
+dismemberment song|blue kid,2,soft-boy,False,major key,0.1282
+dismemberment song|blue kid,2,soft-boy,False,moderate tempo,0.0956
+dismemberment song|blue kid,2,soft-boy,False,relaxed,0.0545
+dismemberment song|blue kid,3,futurism,False,vocal,0.3195
+do i love you|frank wilson,1,mlg,False,fast tempo,0.6616
+do i love you|frank wilson,2,afropunk,False,rock,0.4914
+do i love you|frank wilson,3,alternative,False,rock,0.4914
+down down down|presets,1,mlg,False,fast tempo,0.6616
+down down down|presets,2,90s-cool,False,minor key,0.4088
+down down down|presets,2,90s-cool,False,electronic,0.1074
+down down down|presets,3,2010s-meme-maximalism,False,fast tempo,0.3308
+down down down|presets,3,2010s-meme-maximalism,False,electronic,0.1827
+down under|men at work,1,pc-98,False,bright timbre,0.4563
+down under|men at work,2,futurism,False,vocal,0.3872
+down under|men at work,3,denpa,False,vocal,0.1936
+down under|men at work,3,denpa,False,happy,0.1757
+dr heckyll and mr jive|men at work,1,mlg,False,fast tempo,0.6616
+dr heckyll and mr jive|men at work,2,pc-98,False,bright timbre,0.4211
+dr heckyll and mr jive|men at work,3,brazilian-bombshell,False,rhythm and blues,0.3656
+dreamscape|009 sound system,1,animecore,False,dance,0.5569
+dreamscape|009 sound system,2,dizelasi,False,dance,0.5569
+dreamscape|009 sound system,3,gyaruo,False,dance,0.5569
+dun dun|everglow,1,hauntology,False,electronic,0.3495
+dun dun|everglow,2,simpsonwave,False,electronic,0.3495
+dun dun|everglow,3,thai-modern,False,electronic,0.3495
+dynamite|taio cruz,1,90s-cool,False,minor key,0.4088
+dynamite|taio cruz,1,90s-cool,False,electronic,0.0059
+dynamite|taio cruz,2,animecore,False,dance,0.411
+dynamite|taio cruz,3,dizelasi,False,dance,0.411
+ebeneezer goode|shamen,1,animecore,False,dance,0.6114
+ebeneezer goode|shamen,2,dizelasi,False,dance,0.6114
+ebeneezer goode|shamen,3,gyaruo,False,dance,0.6114
+ecstasy|strawberry switchblade,1,that-girl,False,happy,0.2543
+ecstasy|strawberry switchblade,1,that-girl,False,rhythm and blues,0.1529
+ecstasy|strawberry switchblade,2,global-village-coffeehouse,False,happy,0.2305
+ecstasy|strawberry switchblade,2,global-village-coffeehouse,False,slow tempo,0.0957
+ecstasy|strawberry switchblade,2,global-village-coffeehouse,False,major key,0.049
+ecstasy|strawberry switchblade,3,after-hours,False,slow tempo,0.4079
+ecstasy|strawberry switchblade,3,after-hours,False,jazz,-0.0173
+elvis is everywhere|mojo nixon,1,tropideco,False,slow tempo,0.4079
+elvis is everywhere|mojo nixon,1,tropideco,False,acoustic,0.1162
+elvis is everywhere|mojo nixon,2,uptown-girl,False,slow tempo,0.1875
+elvis is everywhere|mojo nixon,2,uptown-girl,False,major key,0.0989
+elvis is everywhere|mojo nixon,2,uptown-girl,False,male voice,0.0514
+elvis is everywhere|mojo nixon,3,after-hours,False,slow tempo,0.4079
+elvis is everywhere|mojo nixon,3,after-hours,False,jazz,0.0287
+embarrassing|ellis,1,baroque,False,classical,0.6496
+embarrassing|ellis,2,gothic,False,classical,0.6496
+embarrassing|ellis,3,messy-french-girl,False,sad,0.5197
+emerge|fischerspooner,1,victorian-goth,False,slow tempo,0.4079
+emerge|fischerspooner,1,victorian-goth,False,dark timbre,0.2681
+emerge|fischerspooner,2,magician,False,slow tempo,0.2466
+emerge|fischerspooner,2,magician,False,minor key,0.1062
+emerge|fischerspooner,2,magician,False,dark timbre,0.089
+emerge|fischerspooner,3,bombardier,False,hip hop,0.4755
+enamorado de la moda juvenil|radio futura,1,mlg,False,fast tempo,0.6616
+enamorado de la moda juvenil|radio futura,2,denpa,False,happy,0.2495
+enamorado de la moda juvenil|radio futura,2,denpa,False,vocal,0.1917
+enamorado de la moda juvenil|radio futura,3,2-tone,False,fast tempo,0.2529
+enamorado de la moda juvenil|radio futura,3,2-tone,False,bright timbre,0.0334
+enamorado de la moda juvenil|radio futura,3,2-tone,False,male voice,0.0299
+everything i wanted|billie eilish,1,brazilian-bombshell,False,rhythm and blues,0.646
+everything i wanted|billie eilish,2,cholo,False,rhythm and blues,0.646
+everything i wanted|billie eilish,3,coastal-grandmother,False,rhythm and blues,0.323
+everything i wanted|billie eilish,3,coastal-grandmother,False,relaxed,0.2385
+face to face|klinik,1,90s-cool,False,minor key,0.4088
+face to face|klinik,1,90s-cool,False,electronic,0.0729
+face to face|klinik,2,casino,False,minor key,0.1336
+face to face|klinik,2,casino,False,moderate tempo,0.0933
+face to face|klinik,2,casino,False,dance,0.0509
+face to face|klinik,3,animecore,False,dance,0.3151
+fancy footwork|chromeo,1,90s-cool,False,minor key,0.4088
+fancy footwork|chromeo,1,90s-cool,False,electronic,0.1027
+fancy footwork|chromeo,2,bombardier,False,hip hop,0.5075
+fancy footwork|chromeo,3,eshay,False,hip hop,0.5075
+fastlove|george michael,1,90s-cool,False,minor key,0.4088
+fastlove|george michael,1,90s-cool,False,electronic,0.0959
+fastlove|george michael,2,pc-98,False,bright timbre,0.4407
+fastlove|george michael,3,hauntology,False,electronic,0.3262
+feeling good|nina simone,1,gutter-punk,False,acoustic,0.6576
+feeling good|nina simone,2,prairiecore,False,acoustic,0.6576
+feeling good|nina simone,3,rustic,False,acoustic,0.6576
+felys|onoken,1,mlg,False,fast tempo,0.6616
+felys|onoken,2,animecore,False,dance,0.4081
+felys|onoken,3,dizelasi,False,dance,0.4081
+fight|aests,1,bombardier,False,hip hop,0.589
+fight|aests,2,eshay,False,hip hop,0.589
+fight|aests,3,flaite,False,hip hop,0.589
+flamingo|kero kero bonito,1,mlg,False,fast tempo,0.6616
+flamingo|kero kero bonito,2,brazilian-bombshell,False,rhythm and blues,0.5827
+flamingo|kero kero bonito,3,cholo,False,rhythm and blues,0.5827
+fleeting frozen heart|xxtarlit,1,animecore,False,dance,0.4443
+fleeting frozen heart|xxtarlit,2,dizelasi,False,dance,0.4443
+fleeting frozen heart|xxtarlit,3,gyaruo,False,dance,0.4443
+flowers from exile|rome,1,tropideco,False,slow tempo,0.4079
+flowers from exile|rome,1,tropideco,False,acoustic,0.3659
+flowers from exile|rome,2,gutter-punk,False,acoustic,0.7317
+flowers from exile|rome,3,prairiecore,False,acoustic,0.7317
+flying free|pont aeri,1,animecore,False,dance,0.6722
+flying free|pont aeri,2,dizelasi,False,dance,0.6722
+flying free|pont aeri,3,gyaruo,False,dance,0.6722
+focker|late of the pier,1,mlg,False,fast tempo,0.6616
+focker|late of the pier,2,animecore,False,dance,0.57
+focker|late of the pier,3,dizelasi,False,dance,0.57
+for an angel|paul van dyk,1,mlg,False,fast tempo,0.6616
+for an angel|paul van dyk,2,delicate-sweet,False,instrumental,0.6066
+for an angel|paul van dyk,3,tranquil-serenity,False,instrumental,0.3033
+for an angel|paul van dyk,3,tranquil-serenity,False,relaxed,0.2036
+forever|dee dee,1,mlg,False,fast tempo,0.6616
+forever|dee dee,2,tropicalcore,False,fast tempo,0.2205
+forever|dee dee,2,tropicalcore,False,happy,0.1811
+forever|dee dee,2,tropicalcore,False,pop,0.0763
+forever|dee dee,3,delicate-sweet,False,instrumental,0.4448
+freak on a leash|korn,1,cybertwee,False,aggressive,0.3532
+freak on a leash|korn,1,cybertwee,False,rock,0.2327
+freak on a leash|korn,2,visual-kei,False,aggressive,0.3532
+freak on a leash|korn,2,visual-kei,False,rock,0.2327
+freak on a leash|korn,3,afropunk,False,rock,0.4654
+friday night|gfoty,1,mlg,False,fast tempo,0.6616
+friday night|gfoty,2,tropicalcore,False,fast tempo,0.2205
+friday night|gfoty,2,tropicalcore,False,happy,0.1194
+friday night|gfoty,2,tropicalcore,False,pop,0.0895
+friday night|gfoty,3,2010s-meme-maximalism,False,fast tempo,0.3308
+friday night|gfoty,3,2010s-meme-maximalism,False,electronic,0.0972
+funkytown|lipps inc,1,delicate-sweet,False,instrumental,0.5462
+funkytown|lipps inc,2,90s-cool,False,minor key,0.4088
+funkytown|lipps inc,2,90s-cool,False,electronic,0.0521
+funkytown|lipps inc,3,pc-98,False,bright timbre,0.4513
+futile devices|sufjan stevens,1,baroque,False,classical,0.8885
+futile devices|sufjan stevens,2,gothic,False,classical,0.8885
+futile devices|sufjan stevens,3,martial-industrial,False,classical,0.4443
+futile devices|sufjan stevens,3,martial-industrial,False,acoustic,0.3735
+future nostalgia|dua lipa,1,cholombiano,False,danceable,0.337
+future nostalgia|dua lipa,2,pc-98,False,bright timbre,0.322
+future nostalgia|dua lipa,3,geo-boho,False,party,0.1683
+future nostalgia|dua lipa,3,geo-boho,False,pop,0.1502
+future soon|jonathan coulton,1,gothabilly,False,slow tempo,0.4079
+future soon|jonathan coulton,1,gothabilly,False,rock,0.1359
+future soon|jonathan coulton,2,tropideco,False,slow tempo,0.4079
+future soon|jonathan coulton,2,tropideco,False,acoustic,-0.0125
+future soon|jonathan coulton,3,after-hours,False,slow tempo,0.4079
+future soon|jonathan coulton,3,after-hours,False,jazz,-0.0187
+galaxies|laura veirs,1,mlg,False,fast tempo,0.6616
+galaxies|laura veirs,2,arabfunny,False,pop,0.4668
+galaxies|laura veirs,3,bon-chic-bon-genre,False,pop,0.4668
+gambling man|overtones,1,mlg,False,fast tempo,0.6616
+gambling man|overtones,2,arabfunny,False,pop,0.6445
+gambling man|overtones,3,bon-chic-bon-genre,False,pop,0.6445
+geisha dreams|rollergirl,1,animecore,False,dance,0.7779
+geisha dreams|rollergirl,2,dizelasi,False,dance,0.7779
+geisha dreams|rollergirl,3,gyaruo,False,dance,0.7779
+genesis|grimes,1,gothabilly,False,slow tempo,0.4079
+genesis|grimes,1,gothabilly,False,rock,-0.0001
+genesis|grimes,2,after-hours,False,slow tempo,0.4079
+genesis|grimes,2,after-hours,False,jazz,-0.0202
+genesis|grimes,3,tropideco,False,slow tempo,0.4079
+genesis|grimes,3,tropideco,False,acoustic,-0.059
+germanium metallicum|von thronstahl,1,mlg,False,fast tempo,0.6616
+germanium metallicum|von thronstahl,2,delicate-sweet,False,instrumental,0.6121
+germanium metallicum|von thronstahl,3,tranquil-serenity,False,instrumental,0.3061
+germanium metallicum|von thronstahl,3,tranquil-serenity,False,relaxed,0.188
+get up sex machine|james brown,1,pc-98,False,bright timbre,0.4379
+get up sex machine|james brown,2,western,False,moderate tempo,0.1714
+get up sex machine|james brown,2,western,False,male voice,0.1131
+get up sex machine|james brown,2,western,False,bright timbre,0.0595
+get up sex machine|james brown,3,flower-power,False,male voice,0.0856
+get up sex machine|james brown,3,flower-power,False,moderate tempo,0.0766
+get up sex machine|james brown,3,flower-power,False,bright timbre,0.0588
+get your number|mariah carey,1,brazilian-bombshell,False,rhythm and blues,0.5543
+get your number|mariah carey,2,cholo,False,rhythm and blues,0.5543
+get your number|mariah carey,3,after-hours,False,slow tempo,0.4079
+get your number|mariah carey,3,after-hours,False,jazz,-0.0185
+ghostbusters|ray parker jr,1,futurism,False,vocal,0.3865
+ghostbusters|ray parker jr,2,cholombiano,False,danceable,0.3163
+ghostbusters|ray parker jr,3,early-cyber,False,moderate tempo,0.1138
+ghostbusters|ray parker jr,3,early-cyber,False,party,0.0551
+ghostbusters|ray parker jr,3,early-cyber,False,bright timbre,0.0408
+girl can rock|hilary duff,1,mlg,False,fast tempo,0.6616
+girl can rock|hilary duff,2,arabfunny,False,pop,0.6261
+girl can rock|hilary duff,3,bon-chic-bon-genre,False,pop,0.6261
+girls like us|julie ruin,1,delicate-sweet,False,instrumental,0.4877
+girls like us|julie ruin,2,pc-98,False,bright timbre,0.4311
+girls like us|julie ruin,3,indiecraft,False,moderate tempo,0.1917
+girls like us|julie ruin,3,indiecraft,False,instrumental,0.1775
+girls like us|julie ruin,3,indiecraft,False,acoustic,-0.0208
+gods country|ethel cain,1,gutter-punk,False,acoustic,0.4545
+gods country|ethel cain,2,prairiecore,False,acoustic,0.4545
+gods country|ethel cain,3,rustic,False,acoustic,0.4545
+going for gold|shed seven,1,gothabilly,False,slow tempo,0.4079
+going for gold|shed seven,1,gothabilly,False,rock,0.3779
+going for gold|shed seven,2,afropunk,False,rock,0.7558
+going for gold|shed seven,3,alternative,False,rock,0.7558
+grand theft autumn|fall out boy,1,mlg,False,fast tempo,0.6616
+grand theft autumn|fall out boy,2,cybertwee,False,aggressive,0.3173
+grand theft autumn|fall out boy,2,cybertwee,False,rock,0.2966
+grand theft autumn|fall out boy,3,visual-kei,False,aggressive,0.3173
+grand theft autumn|fall out boy,3,visual-kei,False,rock,0.2966
+gravitys rainbow|klaxons,1,afropunk,False,rock,0.7803
+gravitys rainbow|klaxons,2,alternative,False,rock,0.7803
+gravitys rainbow|klaxons,3,atompunk,False,rock,0.7803
+great balls of fire|jerry lee lewis,1,gutter-punk,False,acoustic,0.7046
+great balls of fire|jerry lee lewis,2,prairiecore,False,acoustic,0.7046
+great balls of fire|jerry lee lewis,3,rustic,False,acoustic,0.7046
+halleys comet|billie eilish,1,gutter-punk,False,acoustic,0.7979
+halleys comet|billie eilish,2,prairiecore,False,acoustic,0.7979
+halleys comet|billie eilish,3,rustic,False,acoustic,0.7979
+haschenparty|schnuffel,1,animecore,False,dance,0.4322
+haschenparty|schnuffel,2,dizelasi,False,dance,0.4322
+haschenparty|schnuffel,3,gyaruo,False,dance,0.4322
+haunted cathouse|nekromantix,1,victorian-goth,False,slow tempo,0.4079
+haunted cathouse|nekromantix,1,victorian-goth,False,dark timbre,0.2684
+haunted cathouse|nekromantix,2,gothabilly,False,slow tempo,0.4079
+haunted cathouse|nekromantix,2,gothabilly,False,rock,0.1465
+haunted cathouse|nekromantix,3,after-hours,False,slow tempo,0.4079
+haunted cathouse|nekromantix,3,after-hours,False,jazz,-0.0159
+haunted phonograph|thoushaltnot,1,tropideco,False,slow tempo,0.4079
+haunted phonograph|thoushaltnot,1,tropideco,False,acoustic,0.078
+haunted phonograph|thoushaltnot,2,after-hours,False,slow tempo,0.4079
+haunted phonograph|thoushaltnot,2,after-hours,False,jazz,0.0027
+haunted phonograph|thoushaltnot,3,90s-cool,False,minor key,0.4088
+haunted phonograph|thoushaltnot,3,90s-cool,False,electronic,-0.0185
+have yourself a merry little christmas|,1,baroque,False,classical,0.8832
+have yourself a merry little christmas|,2,gothic,False,classical,0.8832
+have yourself a merry little christmas|,3,martial-industrial,False,classical,0.4416
+have yourself a merry little christmas|,3,martial-industrial,False,acoustic,0.3992
+head like a hole|nine inch nails,1,90s-cool,False,minor key,0.4088
+head like a hole|nine inch nails,1,90s-cool,False,electronic,0.0684
+head like a hole|nine inch nails,2,futurism,False,vocal,0.3367
+head like a hole|nine inch nails,3,vaporgoth,False,dark timbre,0.1743
+head like a hole|nine inch nails,3,vaporgoth,False,electronic,0.0775
+head like a hole|nine inch nails,3,vaporgoth,False,aggressive,0.0721
+heart attack|scarlxrd,1,bubblegum-bling,False,electronic,0.1994
+heart attack|scarlxrd,1,bubblegum-bling,False,major key,0.082
+heart attack|scarlxrd,1,bubblegum-bling,False,moderate tempo,0.029
+heart attack|scarlxrd,2,bombardier,False,hip hop,0.3624
+heart attack|scarlxrd,3,eshay,False,hip hop,0.3624
+hercules|sara bareilles,1,victorian-goth,False,slow tempo,0.4079
+hercules|sara bareilles,1,victorian-goth,False,dark timbre,0.2275
+hercules|sara bareilles,2,tropideco,False,slow tempo,0.4079
+hercules|sara bareilles,2,tropideco,False,acoustic,0.2226
+hercules|sara bareilles,3,brazilian-bombshell,False,rhythm and blues,0.4639
+hey john whats your name again|devil wears prada,1,afropunk,False,rock,0.7557
+hey john whats your name again|devil wears prada,2,alternative,False,rock,0.7557
+hey john whats your name again|devil wears prada,3,atompunk,False,rock,0.7557
+hey kids|molina,1,animecore,False,dance,0.4243
+hey kids|molina,2,dizelasi,False,dance,0.4243
+hey kids|molina,3,gyaruo,False,dance,0.4243
+hey qt|qt,1,that-girl,False,happy,0.242
+hey qt|qt,1,that-girl,False,rhythm and blues,0.2088
+hey qt|qt,2,brazilian-bombshell,False,rhythm and blues,0.4176
+hey qt|qt,3,cholo,False,rhythm and blues,0.4176
+hi im a slut|lil mariko,1,mlg,False,fast tempo,0.6616
+hi im a slut|lil mariko,2,2010s-meme-maximalism,False,fast tempo,0.3308
+hi im a slut|lil mariko,2,2010s-meme-maximalism,False,electronic,0.1794
+hi im a slut|lil mariko,3,bombardier,False,hip hop,0.4954
+higher|taio cruz,1,animecore,False,dance,0.6023
+higher|taio cruz,2,dizelasi,False,dance,0.6023
+higher|taio cruz,3,gyaruo,False,dance,0.6023
+hijo de la luna|mecano,1,gutter-punk,False,acoustic,0.7342
+hijo de la luna|mecano,2,prairiecore,False,acoustic,0.7342
+hijo de la luna|mecano,3,rustic,False,acoustic,0.7342
+hi|hannah diamond,1,delicate-sweet,False,instrumental,0.5298
+hi|hannah diamond,2,tranquil-serenity,False,instrumental,0.2649
+hi|hannah diamond,2,tranquil-serenity,False,relaxed,0.229
+hi|hannah diamond,3,gloomcore,False,relaxed,0.458
+hold on|wilson phillips,1,arabfunny,False,pop,0.6463
+hold on|wilson phillips,2,bon-chic-bon-genre,False,pop,0.6463
+hold on|wilson phillips,3,heisei-retro,False,pop,0.6463
+holdin on|monsta,1,vaporgoth,False,aggressive,0.2404
+holdin on|monsta,1,vaporgoth,False,dark timbre,0.168
+holdin on|monsta,1,vaporgoth,False,electronic,0.1115
+holdin on|monsta,2,90s-cool,False,minor key,0.4088
+holdin on|monsta,2,90s-cool,False,electronic,0.0984
+holdin on|monsta,3,brostep,False,aggressive,0.2404
+holdin on|monsta,3,brostep,False,electronic,0.1115
+holdin on|monsta,3,brostep,False,dance,0.0724
+house of jealous lovers|rapture,1,bombardier,False,hip hop,0.6533
+house of jealous lovers|rapture,2,eshay,False,hip hop,0.6533
+house of jealous lovers|rapture,3,flaite,False,hip hop,0.6533
+human fly|cramps,1,cybertwee,False,aggressive,0.2987
+human fly|cramps,1,cybertwee,False,rock,0.2042
+human fly|cramps,2,visual-kei,False,aggressive,0.2987
+human fly|cramps,2,visual-kei,False,rock,0.2042
+human fly|cramps,3,werewolf,False,minor key,0.1515
+human fly|cramps,3,werewolf,False,rock,0.1281
+human fly|cramps,3,werewolf,False,aggressive,0.1136
+hypnotic tango|my mine,1,delicate-sweet,False,instrumental,0.5102
+hypnotic tango|my mine,2,indiecraft,False,moderate tempo,0.1917
+hypnotic tango|my mine,2,indiecraft,False,instrumental,0.1857
+hypnotic tango|my mine,2,indiecraft,False,acoustic,-0.0155
+hypnotic tango|my mine,3,old-web,False,instrumental,0.2551
+hypnotic tango|my mine,3,old-web,False,electronic,0.0757
+i cant dance|basslovers united,1,animecore,False,dance,0.7069
+i cant dance|basslovers united,2,dizelasi,False,dance,0.7069
+i cant dance|basslovers united,3,gyaruo,False,dance,0.7069
+i cant decide|scissor sisters,1,tropideco,False,slow tempo,0.4079
+i cant decide|scissor sisters,1,tropideco,False,acoustic,0.052
+i cant decide|scissor sisters,2,90s-cool,False,minor key,0.4088
+i cant decide|scissor sisters,2,90s-cool,False,electronic,0.0195
+i cant decide|scissor sisters,3,after-hours,False,slow tempo,0.4079
+i cant decide|scissor sisters,3,after-hours,False,jazz,0.013
+i want you to love me|fiona apple,1,tropideco,False,slow tempo,0.4079
+i want you to love me|fiona apple,1,tropideco,False,acoustic,0.3409
+i want you to love me|fiona apple,2,gutter-punk,False,acoustic,0.6819
+i want you to love me|fiona apple,3,prairiecore,False,acoustic,0.6819
+i was a teenage werewolf|cramps,1,futurism,False,vocal,0.3326
+i was a teenage werewolf|cramps,2,soft-boy,False,major key,0.1282
+i was a teenage werewolf|cramps,2,soft-boy,False,moderate tempo,0.0956
+i was a teenage werewolf|cramps,2,soft-boy,False,relaxed,0.0316
+i was a teenage werewolf|cramps,3,vaporgoth,False,dark timbre,0.1757
+i was a teenage werewolf|cramps,3,vaporgoth,False,aggressive,0.0778
+i was a teenage werewolf|cramps,3,vaporgoth,False,electronic,-0.0081
+ice cream|new young pony club,1,animecore,False,dance,0.6344
+ice cream|new young pony club,2,dizelasi,False,dance,0.6344
+ice cream|new young pony club,3,gyaruo,False,dance,0.6344
+id rather sleep|kero kero bonito,1,mlg,False,fast tempo,0.6616
+id rather sleep|kero kero bonito,2,futurism,False,vocal,0.385
+id rather sleep|kero kero bonito,3,internet-awesomesauce,False,fast tempo,0.2205
+id rather sleep|kero kero bonito,3,internet-awesomesauce,False,vocal,0.1283
+id rather sleep|kero kero bonito,3,internet-awesomesauce,False,electronic,0.0187
+idfc|blackbear,1,gutter-punk,False,acoustic,0.6749
+idfc|blackbear,2,prairiecore,False,acoustic,0.6749
+idfc|blackbear,3,rustic,False,acoustic,0.6749
+im every woman|chaka khan,1,pc-98,False,bright timbre,0.4232
+im every woman|chaka khan,2,kawaii-gamer,False,female voice,0.0938
+im every woman|chaka khan,2,kawaii-gamer,False,happy,0.0652
+im every woman|chaka khan,2,kawaii-gamer,False,electronic,0.0496
+im every woman|chaka khan,3,bubblegum-bling,False,electronic,0.1143
+im every woman|chaka khan,3,bubblegum-bling,False,major key,0.082
+im every woman|chaka khan,3,bubblegum-bling,False,moderate tempo,0.029
+im gonna getcha good|shania twain,1,arabfunny,False,pop,0.5507
+im gonna getcha good|shania twain,2,bon-chic-bon-genre,False,pop,0.5507
+im gonna getcha good|shania twain,3,heisei-retro,False,pop,0.5507
+im like a bird|nelly furtado,1,arabfunny,False,pop,0.4998
+im like a bird|nelly furtado,2,bon-chic-bon-genre,False,pop,0.4998
+im like a bird|nelly furtado,3,heisei-retro,False,pop,0.4998
+in the night|pet shop boys 1986 a later song thematically referencing the zazous,1,animecore,False,dance,0.7071
+in the night|pet shop boys 1986 a later song thematically referencing the zazous,2,dizelasi,False,dance,0.7071
+in the night|pet shop boys 1986 a later song thematically referencing the zazous,3,gyaruo,False,dance,0.7071
+in the still of the night|five satins,1,tropideco,False,slow tempo,0.4079
+in the still of the night|five satins,1,tropideco,False,acoustic,0.3363
+in the still of the night|five satins,2,gutter-punk,False,acoustic,0.6726
+in the still of the night|five satins,3,prairiecore,False,acoustic,0.6726
+inheritor of the forest throne|murgrind,1,baroque,False,classical,0.6033
+inheritor of the forest throne|murgrind,2,gothic,False,classical,0.6033
+inheritor of the forest throne|murgrind,3,romanticism,False,classical,0.3016
+inheritor of the forest throne|murgrind,3,romanticism,False,instrumental,0.2982
+injected with a poison|praga khan,1,mlg,False,fast tempo,0.6616
+injected with a poison|praga khan,2,krocha,False,aggressive,0.1764
+injected with a poison|praga khan,2,krocha,False,fast tempo,0.1654
+injected with a poison|praga khan,2,krocha,False,dance,0.0944
+injected with a poison|praga khan,3,gabber,False,aggressive,0.1624
+injected with a poison|praga khan,3,gabber,False,fast tempo,0.1395
+injected with a poison|praga khan,3,gabber,False,electronic,0.0615
+intergalactic|beastie boys,1,bombardier,False,hip hop,0.6842
+intergalactic|beastie boys,2,eshay,False,hip hop,0.6842
+intergalactic|beastie boys,3,flaite,False,hip hop,0.6842
+its not right but its okay|whitney houston,1,brazilian-bombshell,False,rhythm and blues,0.5903
+its not right but its okay|whitney houston,2,cholo,False,rhythm and blues,0.5903
+its not right but its okay|whitney houston,3,90s-cool,True,minor key,0.4088
+its not right but its okay|whitney houston,3,90s-cool,True,electronic,0.0745
+its your thing|isley brothers,1,mlg,False,fast tempo,0.6616
+its your thing|isley brothers,2,tropicalcore,False,fast tempo,0.2205
+its your thing|isley brothers,2,tropicalcore,False,pop,0.0964
+its your thing|isley brothers,2,tropicalcore,False,happy,0.0764
+its your thing|isley brothers,3,futurism,False,vocal,0.3777
+jack your body|steve silk hurley,1,delicate-sweet,False,instrumental,0.5226
+jack your body|steve silk hurley,2,brazilian-bombshell,False,rhythm and blues,0.5112
+jack your body|steve silk hurley,3,cholo,False,rhythm and blues,0.5112
+jealous|nick jonas,1,victorian-goth,False,slow tempo,0.4079
+jealous|nick jonas,1,victorian-goth,False,dark timbre,0.0928
+jealous|nick jonas,2,chicago-drill,False,slow tempo,0.2039
+jealous|nick jonas,2,chicago-drill,False,hip hop,0.092
+jealous|nick jonas,2,chicago-drill,False,electronic,0.0768
+jealous|nick jonas,3,dungeon-rap,False,slow tempo,0.2039
+jealous|nick jonas,3,dungeon-rap,False,hip hop,0.092
+jealous|nick jonas,3,dungeon-rap,False,electronic,0.0768
+jesus loves the acid|ecstasy club,1,bombardier,False,hip hop,0.7714
+jesus loves the acid|ecstasy club,2,eshay,False,hip hop,0.7714
+jesus loves the acid|ecstasy club,3,flaite,False,hip hop,0.7714
+jingle bell rock|,1,gutter-punk,False,acoustic,0.5289
+jingle bell rock|,2,prairiecore,False,acoustic,0.5289
+jingle bell rock|,3,rustic,False,acoustic,0.5289
+juliet|lmnt,1,gothabilly,False,slow tempo,0.4079
+juliet|lmnt,1,gothabilly,False,rock,0.1931
+juliet|lmnt,2,grunge,False,slow tempo,0.2039
+juliet|lmnt,2,grunge,False,aggressive,0.1538
+juliet|lmnt,2,grunge,False,rock,0.0965
+juliet|lmnt,3,cybertwee,False,aggressive,0.3075
+juliet|lmnt,3,cybertwee,False,rock,0.1931
+killer|ready set,1,90s-cool,False,minor key,0.4088
+killer|ready set,1,90s-cool,False,electronic,0.0904
+killer|ready set,2,dionysism,False,slow tempo,0.2302
+killer|ready set,2,dionysism,False,male voice,0.0637
+killer|ready set,2,dionysism,False,danceable,0.0548
+killer|ready set,3,victorian-goth,False,slow tempo,0.4079
+killer|ready set,3,victorian-goth,False,dark timbre,0.0182
+killin it|krewella,1,mlg,False,fast tempo,0.6616
+killin it|krewella,2,90s-cool,False,minor key,0.4088
+killin it|krewella,2,90s-cool,False,electronic,0.1063
+killin it|krewella,3,2010s-meme-maximalism,False,fast tempo,0.3308
+killin it|krewella,3,2010s-meme-maximalism,False,electronic,0.1808
+kiss|prince,1,bombardier,False,hip hop,0.6854
+kiss|prince,2,eshay,False,hip hop,0.6854
+kiss|prince,3,flaite,False,hip hop,0.6854
+kronos|keaton henson,1,afropunk,False,rock,0.5337
+kronos|keaton henson,2,alternative,False,rock,0.5337
+kronos|keaton henson,3,atompunk,False,rock,0.5337
+la plus belle pour aller danser|sylvie vartan,1,that-girl,False,happy,0.2424
+la plus belle pour aller danser|sylvie vartan,1,that-girl,False,rhythm and blues,0.2204
+la plus belle pour aller danser|sylvie vartan,2,brazilian-bombshell,False,rhythm and blues,0.4407
+la plus belle pour aller danser|sylvie vartan,3,cholo,False,rhythm and blues,0.4407
+last christmas|george michael,1,pc-98,False,bright timbre,0.4563
+last christmas|george michael,2,futurism,False,vocal,0.3809
+last christmas|george michael,3,soft-boy,False,major key,0.1282
+last christmas|george michael,3,soft-boy,False,moderate tempo,0.0956
+last christmas|george michael,3,soft-boy,False,pop,0.0398
+leave|whirr,1,gothabilly,False,slow tempo,0.4079
+leave|whirr,1,gothabilly,False,rock,0.4015
+leave|whirr,2,afropunk,False,rock,0.803
+leave|whirr,3,alternative,False,rock,0.803
+lecole est finie|sheila,1,denpa,False,happy,0.2888
+lecole est finie|sheila,1,denpa,False,vocal,0.1902
+lecole est finie|sheila,2,curly-girly,False,happy,0.2888
+lecole est finie|sheila,2,curly-girly,False,pop,0.1842
+lecole est finie|sheila,3,pc-98,False,bright timbre,0.4563
+lets make love and listen to death from above|cansei de ser sexy,1,90s-cool,False,minor key,0.4088
+lets make love and listen to death from above|cansei de ser sexy,1,90s-cool,False,electronic,0.0678
+lets make love and listen to death from above|cansei de ser sexy,2,arabfunny,False,pop,0.3171
+lets make love and listen to death from above|cansei de ser sexy,3,bon-chic-bon-genre,False,pop,0.3171
+lfo|lfo,1,bombardier,False,hip hop,0.7125
+lfo|lfo,2,eshay,False,hip hop,0.7125
+lfo|lfo,3,flaite,False,hip hop,0.7125
+little lamb|jazmin bean,1,gutter-punk,False,acoustic,0.7108
+little lamb|jazmin bean,2,prairiecore,False,acoustic,0.7108
+little lamb|jazmin bean,3,rustic,False,acoustic,0.7108
+livre iniciativa|mundo livre s a,1,victorian-goth,False,slow tempo,0.4079
+livre iniciativa|mundo livre s a,1,victorian-goth,False,dark timbre,0.2023
+livre iniciativa|mundo livre s a,2,after-hours,False,slow tempo,0.4079
+livre iniciativa|mundo livre s a,2,after-hours,False,jazz,-0.0131
+livre iniciativa|mundo livre s a,3,gothabilly,False,slow tempo,0.4079
+livre iniciativa|mundo livre s a,3,gothabilly,False,rock,-0.0508
+loco|coal chamber,1,mlg,False,fast tempo,0.6616
+loco|coal chamber,2,metalhead,False,fast tempo,0.1323
+loco|coal chamber,2,metalhead,False,aggressive,0.1205
+loco|coal chamber,2,metalhead,False,dark timbre,0.1085
+loco|coal chamber,3,psychobilly,False,fast tempo,0.1654
+loco|coal chamber,3,psychobilly,False,aggressive,0.1506
+loco|coal chamber,3,psychobilly,False,rock,0.0932
+lollipop|mika,1,after-hours,False,slow tempo,0.4079
+lollipop|mika,1,after-hours,False,jazz,-0.0176
+lollipop|mika,2,arabfunny,False,pop,0.3815
+lollipop|mika,3,bon-chic-bon-genre,False,pop,0.3815
+love goes on|hannah diamond,1,tropideco,False,slow tempo,0.4079
+love goes on|hannah diamond,1,tropideco,False,acoustic,0.3524
+love goes on|hannah diamond,2,gutter-punk,False,acoustic,0.7049
+love goes on|hannah diamond,3,prairiecore,False,acoustic,0.7049
+love me again|john newman,1,arabfunny,False,pop,0.564
+love me again|john newman,2,bon-chic-bon-genre,False,pop,0.564
+love me again|john newman,3,heisei-retro,False,pop,0.564
+low rider|war,1,mlg,False,fast tempo,0.6616
+low rider|war,2,delicate-sweet,False,instrumental,0.4231
+low rider|war,3,tranquil-serenity,False,instrumental,0.2115
+low rider|war,3,tranquil-serenity,False,relaxed,0.1848
+lui e lei|piero umiliani,1,tropideco,False,slow tempo,0.4079
+lui e lei|piero umiliani,1,tropideco,False,acoustic,0.1896
+lui e lei|piero umiliani,2,90s-cool,False,minor key,0.4088
+lui e lei|piero umiliani,2,90s-cool,False,electronic,0.0628
+lui e lei|piero umiliani,3,after-hours,False,slow tempo,0.4079
+lui e lei|piero umiliani,3,after-hours,False,jazz,0.0541
+magic man|heart,1,analog-horror,False,jazz,0.3524
+magic man|heart,2,art-deco,False,jazz,0.3524
+magic man|heart,3,dieselpunk,False,jazz,0.3524
+magick|klaxons,1,afropunk,False,rock,0.6884
+magick|klaxons,2,alternative,False,rock,0.6884
+magick|klaxons,3,atompunk,False,rock,0.6884
+mambo italiano|rosemary clooney,1,gutter-punk,False,acoustic,0.7383
+mambo italiano|rosemary clooney,2,prairiecore,False,acoustic,0.7383
+mambo italiano|rosemary clooney,3,rustic,False,acoustic,0.7383
+maneater|nelly furtado,1,mlg,False,fast tempo,0.6616
+maneater|nelly furtado,2,90s-cool,False,minor key,0.4088
+maneater|nelly furtado,2,90s-cool,False,electronic,0.0934
+maneater|nelly furtado,3,2010s-meme-maximalism,False,fast tempo,0.3308
+maneater|nelly furtado,3,2010s-meme-maximalism,False,electronic,0.1589
+manguetown|chico science and nacao zumbi,1,mlg,False,fast tempo,0.6616
+manguetown|chico science and nacao zumbi,2,delicate-sweet,False,instrumental,0.6014
+manguetown|chico science and nacao zumbi,3,cozy-gamer,False,instrumental,0.3007
+manguetown|chico science and nacao zumbi,3,cozy-gamer,False,hip hop,0.2474
+maracatu atomico|chico science and nacao zumbi,1,victorian-goth,False,slow tempo,0.4079
+maracatu atomico|chico science and nacao zumbi,1,victorian-goth,False,dark timbre,0.2703
+maracatu atomico|chico science and nacao zumbi,2,magician,False,slow tempo,0.2466
+maracatu atomico|chico science and nacao zumbi,2,magician,False,minor key,0.1062
+maracatu atomico|chico science and nacao zumbi,2,magician,False,dark timbre,0.0898
+maracatu atomico|chico science and nacao zumbi,3,90s-cool,False,minor key,0.4088
+maracatu atomico|chico science and nacao zumbi,3,90s-cool,False,electronic,0.0642
+marina|rocco granata,1,gutter-punk,False,acoustic,0.8037
+marina|rocco granata,2,prairiecore,False,acoustic,0.8037
+marina|rocco granata,3,rustic,False,acoustic,0.8037
+mariners revenge song|decemberists,1,mlg,False,fast tempo,0.6616
+mariners revenge song|decemberists,2,delicate-sweet,False,instrumental,0.5013
+mariners revenge song|decemberists,3,hellenic,False,fast tempo,0.2353
+mariners revenge song|decemberists,3,hellenic,False,instrumental,0.081
+mariners revenge song|decemberists,3,hellenic,False,dark timbre,0.0616
+mariposas|enanitos verdes,1,mlg,False,fast tempo,0.6616
+mariposas|enanitos verdes,2,tropicalcore,False,fast tempo,0.2205
+mariposas|enanitos verdes,2,tropicalcore,False,pop,0.1449
+mariposas|enanitos verdes,2,tropicalcore,False,happy,0.1399
+mariposas|enanitos verdes,3,pc-98,False,bright timbre,0.4494
+me gusta ser una zorra|vulpess,1,victorian-goth,False,slow tempo,0.4079
+me gusta ser una zorra|vulpess,1,victorian-goth,False,dark timbre,0.1155
+me gusta ser una zorra|vulpess,2,after-hours,False,slow tempo,0.4079
+me gusta ser una zorra|vulpess,2,after-hours,False,jazz,0.0131
+me gusta ser una zorra|vulpess,3,gothabilly,False,slow tempo,0.4079
+me gusta ser una zorra|vulpess,3,gothabilly,False,rock,0.004
+meu esquema|mundo livre s a,1,mlg,False,fast tempo,0.6616
+meu esquema|mundo livre s a,2,gutter-punk,False,acoustic,0.6448
+meu esquema|mundo livre s a,3,prairiecore,False,acoustic,0.6448
+michelle|sir chloe,1,arabfunny,False,pop,0.3469
+michelle|sir chloe,2,bon-chic-bon-genre,False,pop,0.3469
+michelle|sir chloe,3,heisei-retro,False,pop,0.3469
+monster|exo,1,mlg,False,fast tempo,0.6616
+monster|exo,2,krocha,False,aggressive,0.1837
+monster|exo,2,krocha,False,fast tempo,0.1654
+monster|exo,2,krocha,False,dance,0.1172
+monster|exo,3,brostep,False,aggressive,0.2449
+monster|exo,3,brostep,False,dance,0.1562
+monster|exo,3,brostep,False,electronic,0.1093
+montero|lil nas x,1,victorian-goth,False,slow tempo,0.4079
+montero|lil nas x,1,victorian-goth,False,dark timbre,0.1214
+montero|lil nas x,2,brazilian-bombshell,False,rhythm and blues,0.4963
+montero|lil nas x,3,cholo,False,rhythm and blues,0.4963
+moon river|audrey hepburn,1,gutter-punk,False,acoustic,0.7807
+moon river|audrey hepburn,2,prairiecore,False,acoustic,0.7807
+moon river|audrey hepburn,3,rustic,False,acoustic,0.7807
+move your dead bones|dr reanimator,1,animecore,False,dance,0.7957
+move your dead bones|dr reanimator,2,dizelasi,False,dance,0.7957
+move your dead bones|dr reanimator,3,gyaruo,False,dance,0.7957
+mr clean|yung gravy,1,90s-cool,False,minor key,0.4088
+mr clean|yung gravy,1,90s-cool,False,electronic,0.0715
+mr clean|yung gravy,2,futurism,False,vocal,0.3773
+mr clean|yung gravy,3,casino,False,minor key,0.1336
+mr clean|yung gravy,3,casino,False,moderate tempo,0.0933
+mr clean|yung gravy,3,casino,False,electronic,0.0446
+mr kill myself|sewerslvt,1,animecore,False,dance,0.7592
+mr kill myself|sewerslvt,2,dizelasi,False,dance,0.7592
+mr kill myself|sewerslvt,3,gyaruo,False,dance,0.7592
+mtc|s3rl,1,mlg,False,fast tempo,0.6616
+mtc|s3rl,2,delicate-sweet,False,instrumental,0.5414
+mtc|s3rl,3,tropicalcore,False,fast tempo,0.2205
+mtc|s3rl,3,tropicalcore,False,happy,0.1656
+mtc|s3rl,3,tropicalcore,False,pop,0.1317
+must be dreaming|frou frou,1,mlg,False,fast tempo,0.6616
+must be dreaming|frou frou,2,arabfunny,False,pop,0.6105
+must be dreaming|frou frou,3,bon-chic-bon-genre,False,pop,0.6105
+my demons|starset,1,mlg,False,fast tempo,0.6616
+my demons|starset,2,afropunk,False,rock,0.554
+my demons|starset,3,alternative,False,rock,0.554
+my girl|madness,1,90s-cool,False,minor key,0.4088
+my girl|madness,1,90s-cool,False,electronic,-0.065
+my girl|madness,2,futurism,False,vocal,0.3187
+my girl|madness,3,werewolf,False,minor key,0.1515
+my girl|madness,3,werewolf,False,vocal,0.0747
+my girl|madness,3,werewolf,False,aggressive,0.0397
+nemo|nightwish,1,delicate-sweet,False,instrumental,0.5428
+nemo|nightwish,2,cybertwee,False,aggressive,0.2802
+nemo|nightwish,2,cybertwee,False,rock,0.2172
+nemo|nightwish,3,visual-kei,False,aggressive,0.2802
+nemo|nightwish,3,visual-kei,False,rock,0.2172
+never die|tiger army,1,afropunk,False,rock,0.6963
+never die|tiger army,2,alternative,False,rock,0.6963
+never die|tiger army,3,atompunk,False,rock,0.6963
+never gonna let you go|tina moore,1,brazilian-bombshell,False,rhythm and blues,0.39
+never gonna let you go|tina moore,2,cholo,False,rhythm and blues,0.39
+never gonna let you go|tina moore,3,that-girl,False,rhythm and blues,0.195
+never gonna let you go|tina moore,3,that-girl,False,happy,0.1367
+night is young|nelly furtado,1,mlg,False,fast tempo,0.6616
+night is young|nelly furtado,2,tropicalcore,False,fast tempo,0.2205
+night is young|nelly furtado,2,tropicalcore,False,pop,0.1684
+night is young|nelly furtado,2,tropicalcore,False,happy,0.1281
+night is young|nelly furtado,3,arabfunny,False,pop,0.5051
+no lies|noiseworks,1,afropunk,False,rock,0.5503
+no lies|noiseworks,2,alternative,False,rock,0.5503
+no lies|noiseworks,3,atompunk,False,rock,0.5503
+no lie|sean paul,1,arabfunny,False,pop,0.4918
+no lie|sean paul,2,bon-chic-bon-genre,False,pop,0.4918
+no lie|sean paul,3,heisei-retro,False,pop,0.4918
+nothing but a heartache|flirtations,1,pc-98,False,bright timbre,0.4082
+nothing but a heartache|flirtations,2,denpa,False,happy,0.2014
+nothing but a heartache|flirtations,2,denpa,False,vocal,0.189
+nothing but a heartache|flirtations,3,futurism,False,vocal,0.378
+oblivion|grimes,1,victorian-goth,False,slow tempo,0.4079
+oblivion|grimes,1,victorian-goth,False,dark timbre,0.2357
+oblivion|grimes,2,arabfunny,False,pop,0.5696
+oblivion|grimes,3,bon-chic-bon-genre,False,pop,0.5696
+ocean avenue|yellowcard,1,cybertwee,False,aggressive,0.3565
+ocean avenue|yellowcard,1,cybertwee,False,rock,0.3277
+ocean avenue|yellowcard,2,visual-kei,False,aggressive,0.3565
+ocean avenue|yellowcard,2,visual-kei,False,rock,0.3277
+ocean avenue|yellowcard,3,mlg,False,fast tempo,0.6616
+old cape cod|patti page,1,tropideco,False,slow tempo,0.4079
+old cape cod|patti page,1,tropideco,False,acoustic,0.3832
+old cape cod|patti page,2,gutter-punk,False,acoustic,0.7665
+old cape cod|patti page,3,prairiecore,False,acoustic,0.7665
+on a ragga tip|sl2,1,mlg,False,fast tempo,0.6616
+on a ragga tip|sl2,2,krocha,False,aggressive,0.1756
+on a ragga tip|sl2,2,krocha,False,fast tempo,0.1654
+on a ragga tip|sl2,2,krocha,False,dance,0.1052
+on a ragga tip|sl2,3,90s-cool,False,minor key,0.4088
+on a ragga tip|sl2,3,90s-cool,False,electronic,0.0445
+on an evening in roma|dean martin,1,gutter-punk,False,acoustic,0.7941
+on an evening in roma|dean martin,2,prairiecore,False,acoustic,0.7941
+on an evening in roma|dean martin,3,rustic,False,acoustic,0.7941
+on the screen|linear movement,1,delicate-sweet,False,instrumental,0.6108
+on the screen|linear movement,2,ancient-egypt,False,minor key,0.2112
+on the screen|linear movement,2,ancient-egypt,False,instrumental,0.1138
+on the screen|linear movement,2,ancient-egypt,False,aggressive,0.0984
+on the screen|linear movement,3,90s-cool,False,minor key,0.4088
+on the screen|linear movement,3,90s-cool,False,electronic,0.0916
+once in a lifetime|talking heads,1,pc-98,False,bright timbre,0.4563
+once in a lifetime|talking heads,2,arabfunny,False,pop,0.4335
+once in a lifetime|talking heads,3,bon-chic-bon-genre,False,pop,0.4335
+only way is up|yazz,1,futurism,False,vocal,0.3725
+only way is up|yazz,2,pc-98,False,bright timbre,0.3507
+only way is up|yazz,3,bubblegum-bling,False,electronic,0.1429
+only way is up|yazz,3,bubblegum-bling,False,major key,0.082
+only way is up|yazz,3,bubblegum-bling,False,moderate tempo,0.029
+only you|platters,1,tropideco,False,slow tempo,0.4079
+only you|platters,1,tropideco,False,acoustic,0.3701
+only you|platters,2,gutter-punk,False,acoustic,0.7403
+only you|platters,3,prairiecore,False,acoustic,0.7403
+orbitron|duster,1,delicate-sweet,False,instrumental,0.5657
+orbitron|duster,2,indiecraft,False,instrumental,0.2059
+orbitron|duster,2,indiecraft,False,moderate tempo,0.1917
+orbitron|duster,2,indiecraft,False,acoustic,0.095
+orbitron|duster,3,nostalgiacore,False,instrumental,0.2829
+orbitron|duster,3,nostalgiacore,False,acoustic,0.1764
+out on the floor|dobie gray,1,mlg,False,fast tempo,0.6616
+out on the floor|dobie gray,2,denpa,False,happy,0.268
+out on the floor|dobie gray,2,denpa,False,vocal,0.1936
+out on the floor|dobie gray,3,2-tone,False,fast tempo,0.2529
+out on the floor|dobie gray,3,2-tone,False,rock,0.1138
+out on the floor|dobie gray,3,2-tone,False,happy,0.0287
+overdrive|lazerhawk,1,animecore,False,dance,0.7807
+overdrive|lazerhawk,2,dizelasi,False,dance,0.7807
+overdrive|lazerhawk,3,gyaruo,False,dance,0.7807
+oxygene|jean michel jarre,1,delicate-sweet,False,instrumental,0.57
+oxygene|jean michel jarre,2,90s-cool,False,minor key,0.4088
+oxygene|jean michel jarre,2,90s-cool,False,electronic,0.0949
+oxygene|jean michel jarre,3,old-web,False,instrumental,0.285
+oxygene|jean michel jarre,3,old-web,False,electronic,0.1615
+oxytocin|billie eilish,1,90s-cool,False,minor key,0.4088
+oxytocin|billie eilish,1,90s-cool,False,electronic,0.1056
+oxytocin|billie eilish,2,bombardier,False,hip hop,0.3702
+oxytocin|billie eilish,3,eshay,False,hip hop,0.3702
+panis et circenses|os mutantes,1,pc-98,False,bright timbre,0.3851
+panis et circenses|os mutantes,2,curly-girly,False,happy,0.216
+panis et circenses|os mutantes,2,curly-girly,False,pop,0.1558
+panis et circenses|os mutantes,3,arabfunny,False,pop,0.3117
+papas got a brand new bag|james brown,1,pc-98,False,bright timbre,0.4318
+papas got a brand new bag|james brown,2,baroque,False,classical,0.4041
+papas got a brand new bag|james brown,3,gothic,False,classical,0.4041
+paper bag|fiona apple,1,tropideco,False,slow tempo,0.4079
+paper bag|fiona apple,1,tropideco,False,acoustic,0.3468
+paper bag|fiona apple,2,gutter-punk,False,acoustic,0.6937
+paper bag|fiona apple,3,prairiecore,False,acoustic,0.6937
+payback|james brown,1,tropideco,False,slow tempo,0.4079
+payback|james brown,1,tropideco,False,acoustic,0.1264
+payback|james brown,2,after-hours,False,slow tempo,0.4079
+payback|james brown,2,after-hours,False,jazz,0.121
+payback|james brown,3,pc-98,False,bright timbre,0.4104
+pink and blue|hannah diamond,1,mlg,False,fast tempo,0.6616
+pink and blue|hannah diamond,2,brazilian-bombshell,False,rhythm and blues,0.6164
+pink and blue|hannah diamond,3,cholo,False,rhythm and blues,0.6164
+pirate|everglow,1,animecore,False,dance,0.7847
+pirate|everglow,2,dizelasi,False,dance,0.7847
+pirate|everglow,3,gyaruo,False,dance,0.7847
+pogo|digitalism,1,afropunk,False,rock,0.7693
+pogo|digitalism,2,alternative,False,rock,0.7693
+pogo|digitalism,3,atompunk,False,rock,0.7693
+pretty cvnt|sewerslvt,1,gothabilly,False,slow tempo,0.4079
+pretty cvnt|sewerslvt,1,gothabilly,False,rock,0.2419
+pretty cvnt|sewerslvt,2,cybertwee,False,aggressive,0.2864
+pretty cvnt|sewerslvt,2,cybertwee,False,rock,0.2419
+pretty cvnt|sewerslvt,3,visual-kei,False,aggressive,0.2864
+pretty cvnt|sewerslvt,3,visual-kei,False,rock,0.2419
+pretty girl|clairo,1,delicate-sweet,False,instrumental,0.4566
+pretty girl|clairo,2,pc-98,False,bright timbre,0.4532
+pretty girl|clairo,3,western,False,moderate tempo,0.1714
+pretty girl|clairo,3,western,False,male voice,0.1118
+pretty girl|clairo,3,western,False,bright timbre,0.0616
+princess castle|jazmin bean,1,arabfunny,False,pop,0.6233
+princess castle|jazmin bean,2,bon-chic-bon-genre,False,pop,0.6233
+princess castle|jazmin bean,3,heisei-retro,False,pop,0.6233
+promiscuous|nelly furtado,1,90s-cool,False,minor key,0.4088
+promiscuous|nelly furtado,1,90s-cool,False,electronic,0.0869
+promiscuous|nelly furtado,2,neo-tokyo,False,minor key,0.1405
+promiscuous|nelly furtado,2,neo-tokyo,False,electronic,0.0818
+promiscuous|nelly furtado,2,neo-tokyo,False,dark timbre,0.0466
+promiscuous|nelly furtado,3,hauntology,False,electronic,0.2955
+promises|nero,1,animecore,False,dance,0.7614
+promises|nero,2,dizelasi,False,dance,0.7614
+promises|nero,3,gyaruo,False,dance,0.7614
+psycho for your love|meteors,1,ancient-egypt,False,minor key,0.2112
+psycho for your love|meteors,1,ancient-egypt,False,aggressive,0.1278
+psycho for your love|meteors,1,ancient-egypt,False,instrumental,0.0968
+psycho for your love|meteors,2,delicate-sweet,False,instrumental,0.5195
+psycho for your love|meteors,3,90s-cool,False,minor key,0.4088
+psycho for your love|meteors,3,90s-cool,False,electronic,-0.0143
+psychobilly freakout|reverend horton heat,1,afropunk,False,rock,0.7453
+psychobilly freakout|reverend horton heat,2,alternative,False,rock,0.7453
+psychobilly freakout|reverend horton heat,3,atompunk,False,rock,0.7453
+pump up the volume|m a r r s,1,90s-cool,False,minor key,0.4088
+pump up the volume|m a r r s,1,90s-cool,False,electronic,0.0946
+pump up the volume|m a r r s,2,bombardier,False,hip hop,0.434
+pump up the volume|m a r r s,3,eshay,False,hip hop,0.434
+push back the hands|they might be giants,1,arabfunny,False,pop,0.5363
+push back the hands|they might be giants,2,bon-chic-bon-genre,False,pop,0.5363
+push back the hands|they might be giants,3,heisei-retro,False,pop,0.5363
+push the feeling on|nightcrawlers,1,90s-cool,False,minor key,0.4088
+push the feeling on|nightcrawlers,1,90s-cool,False,electronic,0.1005
+push the feeling on|nightcrawlers,2,casino,False,minor key,0.1336
+push the feeling on|nightcrawlers,2,casino,False,moderate tempo,0.0933
+push the feeling on|nightcrawlers,2,casino,False,electronic,0.0626
+push the feeling on|nightcrawlers,3,hauntology,False,electronic,0.3417
+rain|missy elliott,1,mlg,False,fast tempo,0.6616
+rain|missy elliott,2,bombardier,False,hip hop,0.4506
+rain|missy elliott,3,eshay,False,hip hop,0.4506
+rather be|clean bandit,1,brazilian-bombshell,False,rhythm and blues,0.5851
+rather be|clean bandit,2,cholo,False,rhythm and blues,0.5851
+rather be|clean bandit,3,pc-98,False,bright timbre,0.3192
+remember last summer|nxxxxxs,1,mlg,False,fast tempo,0.6616
+remember last summer|nxxxxxs,2,90s-cool,False,minor key,0.4088
+remember last summer|nxxxxxs,2,90s-cool,False,electronic,0.0872
+remember last summer|nxxxxxs,3,2010s-meme-maximalism,False,fast tempo,0.3308
+remember last summer|nxxxxxs,3,2010s-meme-maximalism,False,electronic,0.1483
+remember when|wallows,1,mlg,False,fast tempo,0.6616
+remember when|wallows,2,2-tone,False,fast tempo,0.2529
+remember when|wallows,2,2-tone,False,rock,0.0497
+remember when|wallows,2,2-tone,False,major key,0.0246
+remember when|wallows,3,futurism,False,vocal,0.3285
+rhythm is a dancer|snap,1,90s-cool,False,minor key,0.4088
+rhythm is a dancer|snap,1,90s-cool,False,electronic,0.008
+rhythm is a dancer|snap,2,casino,False,minor key,0.1336
+rhythm is a dancer|snap,2,casino,False,moderate tempo,0.0933
+rhythm is a dancer|snap,2,casino,False,party,0.0077
+rhythm is a dancer|snap,3,ancient-egypt,False,minor key,0.2112
+rhythm is a dancer|snap,3,ancient-egypt,False,moderate tempo,0.0613
+rhythm is a dancer|snap,3,ancient-egypt,False,instrumental,-0.0127
+rock around the clock|bill haley and his comets,1,tropideco,False,slow tempo,0.4079
+rock around the clock|bill haley and his comets,1,tropideco,False,acoustic,0.1051
+rock around the clock|bill haley and his comets,2,after-hours,False,slow tempo,0.4079
+rock around the clock|bill haley and his comets,2,after-hours,False,jazz,0.0421
+rock around the clock|bill haley and his comets,3,uptown-girl,False,slow tempo,0.1875
+rock around the clock|bill haley and his comets,3,uptown-girl,False,major key,0.0989
+rock around the clock|bill haley and his comets,3,uptown-girl,False,vocal,0.0507
+rocket|goldfrapp,1,animecore,False,dance,0.7142
+rocket|goldfrapp,2,dizelasi,False,dance,0.7142
+rocket|goldfrapp,3,gyaruo,False,dance,0.7142
+saccharine|jazmin bean,1,arabfunny,False,pop,0.6887
+saccharine|jazmin bean,2,bon-chic-bon-genre,False,pop,0.6887
+saccharine|jazmin bean,3,heisei-retro,False,pop,0.6887
+samba makossa|chico science and nacao zumbi,1,pc-98,False,bright timbre,0.339
+samba makossa|chico science and nacao zumbi,2,futurism,False,vocal,0.3389
+samba makossa|chico science and nacao zumbi,3,gaucho,False,vocal,0.1695
+samba makossa|chico science and nacao zumbi,3,gaucho,False,acoustic,0.0838
+san francisco|scott mckenzie,1,futurism,False,vocal,0.3653
+san francisco|scott mckenzie,2,denpa,False,vocal,0.1827
+san francisco|scott mckenzie,2,denpa,False,happy,0.1405
+san francisco|scott mckenzie,3,western,False,moderate tempo,0.1714
+san francisco|scott mckenzie,3,western,False,male voice,0.1157
+san francisco|scott mckenzie,3,western,False,happy,0.0265
+santa baby|,1,gutter-punk,False,acoustic,0.7458
+santa baby|,2,prairiecore,False,acoustic,0.7458
+santa baby|,3,rustic,False,acoustic,0.7458
+sci fi wasabi|cibo matto,1,bombardier,False,hip hop,0.5129
+sci fi wasabi|cibo matto,2,eshay,False,hip hop,0.5129
+sci fi wasabi|cibo matto,3,flaite,False,hip hop,0.5129
+she blinded me with science|thomas dolby,1,pc-98,False,bright timbre,0.4407
+she blinded me with science|thomas dolby,2,western,False,moderate tempo,0.1714
+she blinded me with science|thomas dolby,2,western,False,male voice,0.1119
+she blinded me with science|thomas dolby,2,western,False,bright timbre,0.0599
+she blinded me with science|thomas dolby,3,flower-power,False,male voice,0.0847
+she blinded me with science|thomas dolby,3,flower-power,False,moderate tempo,0.0766
+she blinded me with science|thomas dolby,3,flower-power,False,bright timbre,0.0591
+shiny happy people|r e m,1,afropunk,False,rock,0.668
+shiny happy people|r e m,2,alternative,False,rock,0.668
+shiny happy people|r e m,3,atompunk,False,rock,0.668
+shiny|lil mariko,1,bombardier,False,hip hop,0.4801
+shiny|lil mariko,2,eshay,False,hip hop,0.4801
+shiny|lil mariko,3,flaite,False,hip hop,0.4801
+show me love|robin s,1,bombardier,False,hip hop,0.8191
+show me love|robin s,2,eshay,False,hip hop,0.8191
+show me love|robin s,3,flaite,False,hip hop,0.8191
+silas stingy|who,1,denpa,False,happy,0.2238
+silas stingy|who,1,denpa,False,vocal,0.1891
+silas stingy|who,2,futurism,False,vocal,0.3782
+silas stingy|who,3,90s-cool,False,minor key,0.4088
+silas stingy|who,3,90s-cool,False,electronic,-0.0566
+silence|delerium,1,tropideco,False,slow tempo,0.4079
+silence|delerium,1,tropideco,False,acoustic,0.3725
+silence|delerium,2,gutter-punk,False,acoustic,0.745
+silence|delerium,3,prairiecore,False,acoustic,0.745
+skullcrusher mountain|jonathan coulton,1,mlg,False,fast tempo,0.6616
+skullcrusher mountain|jonathan coulton,2,pc-98,False,bright timbre,0.4332
+skullcrusher mountain|jonathan coulton,3,2-tone,False,fast tempo,0.2529
+skullcrusher mountain|jonathan coulton,3,2-tone,False,male voice,0.0399
+skullcrusher mountain|jonathan coulton,3,2-tone,False,bright timbre,0.0386
+sky my house band|spiritual sky,1,90s-cool,False,minor key,0.4088
+sky my house band|spiritual sky,1,90s-cool,False,electronic,0.0722
+sky my house band|spiritual sky,2,casino,False,minor key,0.1336
+sky my house band|spiritual sky,2,casino,False,moderate tempo,0.0933
+sky my house band|spiritual sky,2,casino,False,electronic,0.045
+sky my house band|spiritual sky,3,ancient-egypt,False,minor key,0.2112
+sky my house band|spiritual sky,3,ancient-egypt,False,moderate tempo,0.0613
+sky my house band|spiritual sky,3,ancient-egypt,False,aggressive,0.0494
+sleepyhead|passion pit,1,futurism,False,vocal,0.3735
+sleepyhead|passion pit,2,denpa,False,vocal,0.1868
+sleepyhead|passion pit,2,denpa,False,happy,0.1713
+sleepyhead|passion pit,3,guochao,False,vocal,0.1868
+sleepyhead|passion pit,3,guochao,False,pop,0.1535
+something for audrey|henry mancini,1,analog-horror,False,jazz,0.8158
+something for audrey|henry mancini,2,art-deco,False,jazz,0.8158
+something for audrey|henry mancini,3,dieselpunk,False,jazz,0.8158
+space junk|wang chung,1,brazilian-bombshell,False,rhythm and blues,0.5907
+space junk|wang chung,2,cholo,False,rhythm and blues,0.5907
+space junk|wang chung,3,coastal-grandmother,False,rhythm and blues,0.2954
+space junk|wang chung,3,coastal-grandmother,False,relaxed,0.196
+stars will fall|duster,1,tropideco,False,slow tempo,0.4079
+stars will fall|duster,1,tropideco,False,acoustic,0.4009
+stars will fall|duster,2,gutter-punk,False,acoustic,0.8017
+stars will fall|duster,3,prairiecore,False,acoustic,0.8017
+stay|sash,1,mlg,False,fast tempo,0.6616
+stay|sash,2,animecore,False,dance,0.5083
+stay|sash,3,dizelasi,False,dance,0.5083
+step|kara,1,90s-cool,False,minor key,0.4088
+step|kara,1,90s-cool,False,electronic,0.0405
+step|kara,2,vaporgoth,False,aggressive,0.2421
+step|kara,2,vaporgoth,False,dark timbre,0.1405
+step|kara,2,vaporgoth,False,electronic,0.0459
+step|kara,3,ancient-egypt,False,minor key,0.2112
+step|kara,3,ancient-egypt,False,aggressive,0.1451
+step|kara,3,ancient-egypt,False,moderate tempo,0.0613
+still life|sitcom,1,mlg,False,fast tempo,0.6616
+still life|sitcom,2,gutter-punk,False,acoustic,0.471
+still life|sitcom,3,prairiecore,False,acoustic,0.471
+stuff is way|they might be giants,1,delicate-sweet,False,instrumental,0.5837
+stuff is way|they might be giants,2,tranquil-serenity,False,instrumental,0.2919
+stuff is way|they might be giants,2,tranquil-serenity,False,relaxed,0.219
+stuff is way|they might be giants,3,90s-cool,False,minor key,0.4088
+stuff is way|they might be giants,3,90s-cool,False,electronic,0.0925
+suburban rebels|business,1,gothabilly,False,slow tempo,0.4079
+suburban rebels|business,1,gothabilly,False,rock,0.3313
+suburban rebels|business,2,cybertwee,False,aggressive,0.3648
+suburban rebels|business,2,cybertwee,False,rock,0.3313
+suburban rebels|business,3,visual-kei,False,aggressive,0.3648
+suburban rebels|business,3,visual-kei,False,rock,0.3313
+sugar water|cibo matto,1,mlg,False,fast tempo,0.6616
+sugar water|cibo matto,2,90s-cool,False,minor key,0.4088
+sugar water|cibo matto,2,90s-cool,False,electronic,0.0906
+sugar water|cibo matto,3,2010s-meme-maximalism,False,fast tempo,0.3308
+sugar water|cibo matto,3,2010s-meme-maximalism,False,electronic,0.1541
+summertime blues|eddie cochran,1,mlg,False,fast tempo,0.6616
+summertime blues|eddie cochran,2,pc-98,False,bright timbre,0.3467
+summertime blues|eddie cochran,3,futurism,False,vocal,0.3331
+sunset|midnight,1,pc-98,False,bright timbre,0.4563
+sunset|midnight,2,cholombiano,False,danceable,0.3378
+sunset|midnight,3,western,False,moderate tempo,0.1714
+sunset|midnight,3,western,False,male voice,0.0836
+sunset|midnight,3,western,False,bright timbre,0.062
+super natural|danny l harle,1,mlg,False,fast tempo,0.6616
+super natural|danny l harle,2,2010s-meme-maximalism,False,fast tempo,0.3308
+super natural|danny l harle,2,2010s-meme-maximalism,False,electronic,0.1283
+super natural|danny l harle,3,internet-awesomesauce,False,fast tempo,0.2205
+super natural|danny l harle,3,internet-awesomesauce,False,vocal,0.1117
+super natural|danny l harle,3,internet-awesomesauce,False,electronic,0.0856
+supermodel|rupaul,1,animecore,False,dance,0.5898
+supermodel|rupaul,2,dizelasi,False,dance,0.5898
+supermodel|rupaul,3,gyaruo,False,dance,0.5898
+sweet like chocolate|shanks and bigfoot,1,mlg,False,fast tempo,0.6616
+sweet like chocolate|shanks and bigfoot,2,brazilian-bombshell,False,rhythm and blues,0.5724
+sweet like chocolate|shanks and bigfoot,3,cholo,False,rhythm and blues,0.5724
+swingamajig|electric swing circus,1,delicate-sweet,False,instrumental,0.4482
+swingamajig|electric swing circus,2,old-web,False,instrumental,0.2241
+swingamajig|electric swing circus,2,old-web,False,electronic,0.1577
+swingamajig|electric swing circus,3,dreampunk,False,moderate tempo,0.1307
+swingamajig|electric swing circus,3,dreampunk,False,instrumental,0.1121
+swingamajig|electric swing circus,3,dreampunk,False,electronic,0.0788
+tainted love|gloria jones,1,mlg,False,fast tempo,0.6616
+tainted love|gloria jones,2,tropicalcore,False,fast tempo,0.2205
+tainted love|gloria jones,2,tropicalcore,False,happy,0.1589
+tainted love|gloria jones,2,tropicalcore,False,pop,0.1139
+tainted love|gloria jones,3,denpa,False,happy,0.2383
+tainted love|gloria jones,3,denpa,False,vocal,0.1814
+taur nu fuin|thangorodrim,1,mlg,False,fast tempo,0.6616
+taur nu fuin|thangorodrim,2,baroque,False,classical,0.6313
+taur nu fuin|thangorodrim,3,gothic,False,classical,0.6313
+tear it up|johnny burnette and the rock and roll trio,1,brazilian-bombshell,False,rhythm and blues,0.437
+tear it up|johnny burnette and the rock and roll trio,2,cholo,False,rhythm and blues,0.437
+tear it up|johnny burnette and the rock and roll trio,3,pc-98,False,bright timbre,0.4267
+technodisco|alex m vs marc van damme,1,animecore,False,dance,0.8006
+technodisco|alex m vs marc van damme,2,dizelasi,False,dance,0.8006
+technodisco|alex m vs marc van damme,3,gyaruo,False,dance,0.8006
+telepatia|,1,victorian-goth,False,slow tempo,0.4079
+telepatia|,1,victorian-goth,False,dark timbre,0.269
+telepatia|,2,delicate-sweet,False,instrumental,0.4747
+telepatia|,3,magician,False,slow tempo,0.2466
+telepatia|,3,magician,False,minor key,0.1062
+telepatia|,3,magician,False,dark timbre,0.0893
+tennis court|lorde,1,victorian-goth,False,slow tempo,0.4079
+tennis court|lorde,1,victorian-goth,False,dark timbre,0.1619
+tennis court|lorde,2,after-hours,False,slow tempo,0.4079
+tennis court|lorde,2,after-hours,False,jazz,-0.0223
+tennis court|lorde,3,gloomcore,False,relaxed,0.3751
+thankful|kelly clarkson,1,brazilian-bombshell,False,rhythm and blues,0.7259
+thankful|kelly clarkson,2,cholo,False,rhythm and blues,0.7259
+thankful|kelly clarkson,3,mlg,False,fast tempo,0.6616
+thanksgiving theme|vince guaraldi trio,1,gutter-punk,False,acoustic,0.8
+thanksgiving theme|vince guaraldi trio,2,prairiecore,False,acoustic,0.8
+thanksgiving theme|vince guaraldi trio,3,rustic,False,acoustic,0.8
+that boy that girl|hadouken,1,mlg,False,fast tempo,0.6616
+that boy that girl|hadouken,2,2010s-meme-maximalism,False,fast tempo,0.3308
+that boy that girl|hadouken,2,2010s-meme-maximalism,False,electronic,0.1813
+that boy that girl|hadouken,3,internet-awesomesauce,False,fast tempo,0.2205
+that boy that girl|hadouken,3,internet-awesomesauce,False,vocal,0.1282
+that boy that girl|hadouken,3,internet-awesomesauce,False,electronic,0.1209
+thatll be the day|crickets,1,gutter-punk,False,acoustic,0.539
+thatll be the day|crickets,2,prairiecore,False,acoustic,0.539
+thatll be the day|crickets,3,rustic,False,acoustic,0.539
+thats amore|dean martin,1,gutter-punk,False,acoustic,0.7267
+thats amore|dean martin,2,prairiecore,False,acoustic,0.7267
+thats amore|dean martin,3,rustic,False,acoustic,0.7267
+theme|jurgen vries,1,mlg,False,fast tempo,0.6616
+theme|jurgen vries,2,90s-cool,False,minor key,0.4088
+theme|jurgen vries,2,90s-cool,False,electronic,0.1031
+theme|jurgen vries,3,2010s-meme-maximalism,False,fast tempo,0.3308
+theme|jurgen vries,3,2010s-meme-maximalism,False,electronic,0.1753
+there is light in us|mathbonus,1,brazilian-bombshell,False,rhythm and blues,0.736
+there is light in us|mathbonus,2,cholo,False,rhythm and blues,0.736
+there is light in us|mathbonus,3,victorian-goth,False,slow tempo,0.4079
+there is light in us|mathbonus,3,victorian-goth,False,dark timbre,0.2694
+things that rhyme with orange|i set my friends on fire,1,mlg,False,fast tempo,0.6616
+things that rhyme with orange|i set my friends on fire,2,afropunk,False,rock,0.6041
+things that rhyme with orange|i set my friends on fire,3,alternative,False,rock,0.6041
+this is acid|maurice,1,90s-cool,False,minor key,0.4088
+this is acid|maurice,1,90s-cool,False,electronic,0.0934
+this is acid|maurice,2,delicate-sweet,False,instrumental,0.5011
+this is acid|maurice,3,brostep,False,aggressive,0.2274
+this is acid|maurice,3,brostep,False,dance,0.1549
+this is acid|maurice,3,brostep,False,electronic,0.1059
+thunder perfect mind|current 93,1,gutter-punk,False,acoustic,0.7848
+thunder perfect mind|current 93,2,prairiecore,False,acoustic,0.7848
+thunder perfect mind|current 93,3,rustic,False,acoustic,0.7848
+tombola|marisol,1,after-hours,False,slow tempo,0.4079
+tombola|marisol,1,after-hours,False,jazz,0.4048
+tombola|marisol,2,analog-horror,False,jazz,0.8096
+tombola|marisol,3,art-deco,False,jazz,0.8096
+tourner dans le vide|indila,1,90s-cool,False,minor key,0.4088
+tourner dans le vide|indila,1,90s-cool,False,electronic,0.011
+tourner dans le vide|indila,2,indiecraft,False,moderate tempo,0.1917
+tourner dans le vide|indila,2,indiecraft,False,instrumental,0.0932
+tourner dans le vide|indila,2,indiecraft,False,acoustic,0.0591
+tourner dans le vide|indila,3,femme-fatale,True,dark timbre,0.1045
+tourner dans le vide|indila,3,femme-fatale,True,female voice,0.0928
+tourner dans le vide|indila,3,femme-fatale,True,pop,0.0543
+train kept a rollin|johnny burnette and the rock and roll trio,1,mlg,False,fast tempo,0.6616
+train kept a rollin|johnny burnette and the rock and roll trio,2,90s-cool,False,minor key,0.4088
+train kept a rollin|johnny burnette and the rock and roll trio,2,90s-cool,False,electronic,-0.0799
+train kept a rollin|johnny burnette and the rock and roll trio,3,brazilian-bombshell,False,rhythm and blues,0.2701
+trees and flowers|strawberry switchblade,1,gutter-punk,False,acoustic,0.5933
+trees and flowers|strawberry switchblade,2,prairiecore,False,acoustic,0.5933
+trees and flowers|strawberry switchblade,3,rustic,False,acoustic,0.5933
+tricky disco|discotronic,1,animecore,False,dance,0.8054
+tricky disco|discotronic,2,dizelasi,False,dance,0.8054
+tricky disco|discotronic,3,gyaruo,False,dance,0.8054
+triste|elis regina,1,mlg,False,fast tempo,0.6616
+triste|elis regina,2,gloomcore,False,relaxed,0.3816
+triste|elis regina,3,signalwave,False,relaxed,0.3816
+turn it up|potatoheadz,1,animecore,False,dance,0.7226
+turn it up|potatoheadz,2,dizelasi,False,dance,0.7226
+turn it up|potatoheadz,3,gyaruo,False,dance,0.7226
+tva|natalie holt,1,delicate-sweet,False,instrumental,0.6088
+tva|natalie holt,2,indiecraft,False,instrumental,0.2216
+tva|natalie holt,2,indiecraft,False,moderate tempo,0.1917
+tva|natalie holt,2,indiecraft,False,acoustic,0.0665
+tva|natalie holt,3,arabfunny,False,pop,0.4397
+twenty flight rock|eddie cochran,1,gutter-punk,False,acoustic,0.6856
+twenty flight rock|eddie cochran,2,prairiecore,False,acoustic,0.6856
+twenty flight rock|eddie cochran,3,rustic,False,acoustic,0.6856
+twiggy twiggy|pizzicato five,1,tropideco,False,slow tempo,0.4079
+twiggy twiggy|pizzicato five,1,tropideco,False,acoustic,0.0896
+twiggy twiggy|pizzicato five,2,uptown-girl,False,slow tempo,0.1875
+twiggy twiggy|pizzicato five,2,uptown-girl,False,major key,0.0989
+twiggy twiggy|pizzicato five,2,uptown-girl,False,bright timbre,0.0347
+twiggy twiggy|pizzicato five,3,pc-98,False,bright timbre,0.401
+twisted|missio,1,futurism,False,vocal,0.369
+twisted|missio,2,cholombiano,False,danceable,0.3393
+twisted|missio,3,hauntology,False,electronic,0.3259
+until the day i die|story of the year,1,gothabilly,False,slow tempo,0.4079
+until the day i die|story of the year,1,gothabilly,False,rock,0.0769
+until the day i die|story of the year,2,grunge,False,slow tempo,0.2039
+until the day i die|story of the year,2,grunge,False,vocal,0.0962
+until the day i die|story of the year,2,grunge,False,aggressive,0.0587
+until the day i die|story of the year,3,futurism,False,vocal,0.3849
+vampires dont exist|calabrese,1,afropunk,False,rock,0.7595
+vampires dont exist|calabrese,2,alternative,False,rock,0.7595
+vampires dont exist|calabrese,3,atompunk,False,rock,0.7595
+volare|dean martin,1,gutter-punk,False,acoustic,0.7761
+volare|dean martin,2,prairiecore,False,acoustic,0.7761
+volare|dean martin,3,rustic,False,acoustic,0.7761
+walking the line|tha playah,1,animecore,False,dance,0.712
+walking the line|tha playah,2,dizelasi,False,dance,0.712
+walking the line|tha playah,3,gyaruo,False,dance,0.712
+weird science|oingo boingo,1,cybertwee,False,aggressive,0.3044
+weird science|oingo boingo,1,cybertwee,False,rock,0.2703
+weird science|oingo boingo,2,visual-kei,False,aggressive,0.3044
+weird science|oingo boingo,2,visual-kei,False,rock,0.2703
+weird science|oingo boingo,3,afropunk,False,rock,0.5405
+werewolves of london|warren zevon,1,gutter-punk,False,acoustic,0.5156
+werewolves of london|warren zevon,2,prairiecore,False,acoustic,0.5156
+werewolves of london|warren zevon,3,rustic,False,acoustic,0.5156
+when im small|phantogram,1,victorian-goth,False,slow tempo,0.4079
+when im small|phantogram,1,victorian-goth,False,dark timbre,0.1095
+when im small|phantogram,2,dionysism,False,slow tempo,0.2302
+when im small|phantogram,2,dionysism,False,male voice,0.0664
+when im small|phantogram,2,dionysism,False,danceable,0.0395
+when im small|phantogram,3,after-hours,False,slow tempo,0.4079
+when im small|phantogram,3,after-hours,False,jazz,-0.0184
+where is my mind|pixies,1,mlg,False,fast tempo,0.6616
+where is my mind|pixies,2,delicate-sweet,False,instrumental,0.502
+where is my mind|pixies,3,pc-98,False,bright timbre,0.4488
+who i am hates who ive been|relient k,1,afropunk,False,rock,0.7911
+who i am hates who ive been|relient k,2,alternative,False,rock,0.7911
+who i am hates who ive been|relient k,3,atompunk,False,rock,0.7911
+wicked game|ursine vulpine,1,tropideco,False,slow tempo,0.4079
+wicked game|ursine vulpine,1,tropideco,False,acoustic,0.2049
+wicked game|ursine vulpine,2,brazilian-bombshell,False,rhythm and blues,0.5512
+wicked game|ursine vulpine,3,cholo,False,rhythm and blues,0.5512
+wilderness|sleeping at last,1,mlg,False,fast tempo,0.6616
+wilderness|sleeping at last,2,pc-98,False,bright timbre,0.4563
+wilderness|sleeping at last,3,2-tone,False,fast tempo,0.2529
+wilderness|sleeping at last,3,2-tone,False,rock,0.0535
+wilderness|sleeping at last,3,2-tone,False,bright timbre,0.0406
+wir tanzen im 4 eck|stereo total,1,mlg,False,fast tempo,0.6616
+wir tanzen im 4 eck|stereo total,2,90s-cool,False,minor key,0.4088
+wir tanzen im 4 eck|stereo total,2,90s-cool,False,electronic,0.0848
+wir tanzen im 4 eck|stereo total,3,2010s-meme-maximalism,False,fast tempo,0.3308
+wir tanzen im 4 eck|stereo total,3,2010s-meme-maximalism,False,electronic,0.1442
+witch doctor|cartoons,1,mlg,False,fast tempo,0.6616
+witch doctor|cartoons,2,bombardier,False,hip hop,0.4743
+witch doctor|cartoons,3,eshay,False,hip hop,0.4743
+wolf|iced earth,1,cybertwee,False,aggressive,0.35
+wolf|iced earth,1,cybertwee,False,rock,0.3257
+wolf|iced earth,2,visual-kei,False,aggressive,0.35
+wolf|iced earth,2,visual-kei,False,rock,0.3257
+wolf|iced earth,3,afropunk,False,rock,0.6514
+wonderful dream|melanie thornton,1,mlg,False,fast tempo,0.6616
+wonderful dream|melanie thornton,2,arabfunny,False,pop,0.6208
+wonderful dream|melanie thornton,3,bon-chic-bon-genre,False,pop,0.6208
+word up|cameo,1,vaporgoth,False,dark timbre,0.1481
+word up|cameo,1,vaporgoth,False,aggressive,0.1334
+word up|cameo,1,vaporgoth,False,electronic,0.0953
+word up|cameo,2,sigilkore,False,dark timbre,0.0889
+word up|cameo,2,sigilkore,False,aggressive,0.08
+word up|cameo,2,sigilkore,False,electronic,0.0572
+word up|cameo,3,neoperreo,False,aggressive,0.1
+word up|cameo,3,neoperreo,False,danceable,0.0734
+word up|cameo,3,neoperreo,False,electronic,0.0715
+worldwide torture|jazmin bean,1,afropunk,False,rock,0.7529
+worldwide torture|jazmin bean,2,alternative,False,rock,0.7529
+worldwide torture|jazmin bean,3,atompunk,False,rock,0.7529
+xs|rina sawayama,1,90s-cool,False,minor key,0.4088
+xs|rina sawayama,1,90s-cool,False,electronic,0.0654
+xs|rina sawayama,2,sanriocore,False,aggressive,0.2391
+xs|rina sawayama,2,sanriocore,False,pop,0.1286
+xs|rina sawayama,2,sanriocore,False,electronic,0.0741
+xs|rina sawayama,3,ancient-egypt,False,minor key,0.2112
+xs|rina sawayama,3,ancient-egypt,False,aggressive,0.1433
+xs|rina sawayama,3,ancient-egypt,False,moderate tempo,0.0613
+xxxo|m i a,1,arabfunny,False,pop,0.3678
+xxxo|m i a,2,bon-chic-bon-genre,False,pop,0.3678
+xxxo|m i a,3,heisei-retro,False,pop,0.3678
+yakety yak|coasters,1,pc-98,False,bright timbre,0.3371
+yakety yak|coasters,2,western,False,moderate tempo,0.1714
+yakety yak|coasters,2,western,False,male voice,0.1046
+yakety yak|coasters,2,western,False,bright timbre,0.0458
+yakety yak|coasters,3,brazilian-bombshell,False,rhythm and blues,0.2616
+yandere complex|sewerslvt,1,animecore,False,dance,0.8017
+yandere complex|sewerslvt,2,dizelasi,False,dance,0.8017
+yandere complex|sewerslvt,3,gyaruo,False,dance,0.8017
+yeah 3x|chris brown,1,pc-98,False,bright timbre,0.4503
+yeah 3x|chris brown,2,cholombiano,False,danceable,0.3358
+yeah 3x|chris brown,3,arabfunny,False,pop,0.3334
+you didnt say a word|yvonne baker,1,mlg,False,fast tempo,0.6616
+you didnt say a word|yvonne baker,2,90s-cool,False,minor key,0.4088
+you didnt say a word|yvonne baker,2,90s-cool,False,electronic,0.0263
+you didnt say a word|yvonne baker,3,dark-nautical,False,rock,0.274
+you didnt say a word|yvonne baker,3,dark-nautical,False,male voice,0.0966
+you didnt say a word|yvonne baker,3,dark-nautical,False,acoustic,0.006
+you look so good|moe shop,1,vaporgoth,False,aggressive,0.2449
+you look so good|moe shop,1,vaporgoth,False,dark timbre,0.1635
+you look so good|moe shop,1,vaporgoth,False,electronic,0.1155
+you look so good|moe shop,2,neoperreo,False,aggressive,0.1837
+you look so good|moe shop,2,neoperreo,False,hip hop,0.0924
+you look so good|moe shop,2,neoperreo,False,electronic,0.0866
+you look so good|moe shop,3,brostep,False,aggressive,0.2449
+you look so good|moe shop,3,brostep,False,electronic,0.1155
+you look so good|moe shop,3,brostep,False,dance,0.0703
+you make me feel|sylvester,1,mlg,False,fast tempo,0.6616
+you make me feel|sylvester,2,delicate-sweet,False,instrumental,0.5984
+you make me feel|sylvester,3,pc-98,False,bright timbre,0.4563
+you should see me in a crown|billie eilish,1,victorian-goth,False,slow tempo,0.4079
+you should see me in a crown|billie eilish,1,victorian-goth,False,dark timbre,0.2528
+you should see me in a crown|billie eilish,2,brazilian-bombshell,False,rhythm and blues,0.6487
+you should see me in a crown|billie eilish,3,cholo,False,rhythm and blues,0.6487
+youll miss me when im not around|grimes,1,victorian-goth,False,slow tempo,0.4079
+youll miss me when im not around|grimes,1,victorian-goth,False,dark timbre,0.1109
+youll miss me when im not around|grimes,2,90s-cool,False,minor key,0.4088
+youll miss me when im not around|grimes,2,90s-cool,False,electronic,0.1002
+youll miss me when im not around|grimes,3,arabfunny,False,pop,0.4523
+мало|акула,1,mlg,False,fast tempo,0.6616
+мало|акула,2,delicate-sweet,False,instrumental,0.4902
+мало|акула,3,2010s-meme-maximalism,False,fast tempo,0.3308
+мало|акула,3,2010s-meme-maximalism,False,electronic,0.1223

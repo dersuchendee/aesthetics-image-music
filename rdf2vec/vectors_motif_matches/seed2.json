@@ -1,0 +1,33 @@
+{
+ "seed": 2,
+ "PYTHONHASHSEED": "0",
+ "source": "data/kg/experimental/aesthetics-kg.experimental.ttl",
+ "walk_graph": "literals cut; reverse links of vibe:forAesthetic and vibe:withEntity added (urn:walk:...)",
+ "triples": 187975,
+ "entities": {
+  "aesthetics": 1031,
+  "colours": 101,
+  "motifs": 4703
+ },
+ "motif_matches": "data/kg/motif_matches.ttl, both directions",
+ "walker": "SeededRandomWalker(max_depth=8, max_walks=200)",
+ "walks_from": "all",
+ "word2vec": "ShuffledWord2Vec(epochs=5, sg=1, vector_size=100, seed=2, workers=1)",
+ "his tests": {
+  "subgenres recall@10": 0.4596753555086888,
+  "projection color": {
+   "MRR": 0.8942949283227062,
+   "Hits@1": 0.8571428571428571,
+   "Hits@5": 0.9206349206349206,
+   "Hits@10": 0.9603174603174603,
+   "n_test": 126
+  },
+  "projection motif": {
+   "MRR": 0.9097001763668431,
+   "Hits@1": 0.8535353535353535,
+   "Hits@5": 0.9848484848484849,
+   "Hits@10": 1.0,
+   "n_test": 198
+  }
+ }
+}

@@ -1,0 +1,540 @@
+{
+ "normalisation": {
+  "graph_profiles": "zscore",
+  "text_profiles": "zscore",
+  "combined_profiles": "raw",
+  "graph_pair_profiles": "zscore",
+  "text_pair_profiles": "zscore",
+  "linear_profiles": "zscore"
+ },
+ "results": {
+  "graph_profiles | commons_test->songs": {
+   "recall@10": 0.07635789025090159,
+   "ndcg@10": 0.051171610397431726,
+   "ndcg@10_sub": 0.05392330559446976,
+   "queries": 588,
+   "queries_without_relevant": 370,
+   "queries_without_relevant_sub": 363
+  },
+  "graph_profiles | songs->commons_test": {
+   "recall@10": 0.09933531019245306,
+   "ndcg@10": 0.07635767801039237,
+   "ndcg@10_sub": 0.0773335928076139,
+   "queries": 369,
+   "queries_without_relevant": 159,
+   "queries_without_relevant_sub": 149
+  },
+  "graph_profiles | arena_test->songs": {
+   "recall@10": 0.03378490844675428,
+   "ndcg@10": 0.02721587374513832,
+   "ndcg@10_sub": 0.025579802918931416,
+   "queries": 12393,
+   "queries_without_relevant": 8863,
+   "queries_without_relevant_sub": 7831
+  },
+  "graph_profiles | songs->arena_test": {
+   "recall@10": 0.003299379203709329,
+   "ndcg@10": 0.09788566157207271,
+   "ndcg@10_sub": 0.09642882480035318,
+   "queries": 369,
+   "queries_without_relevant": 315,
+   "queries_without_relevant_sub": 288
+  },
+  "text_profiles | commons_test->songs": {
+   "recall@10": 0.05798335389201552,
+   "ndcg@10": 0.04339103643240301,
+   "ndcg@10_sub": 0.04499949268731837,
+   "queries": 588,
+   "queries_without_relevant": 370,
+   "queries_without_relevant_sub": 363
+  },
+  "text_profiles | songs->commons_test": {
+   "recall@10": 0.0695578231292517,
+   "ndcg@10": 0.05009164106417341,
+   "ndcg@10_sub": 0.05247055593887313,
+   "queries": 369,
+   "queries_without_relevant": 159,
+   "queries_without_relevant_sub": 149
+  },
+  "text_profiles | arena_test->songs": {
+   "recall@10": 0.04813314329260356,
+   "ndcg@10": 0.030874130280970098,
+   "ndcg@10_sub": 0.028888789824208286,
+   "queries": 12393,
+   "queries_without_relevant": 8863,
+   "queries_without_relevant_sub": 7831
+  },
+  "text_profiles | songs->arena_test": {
+   "recall@10": 0.0021908379008961708,
+   "ndcg@10": 0.07115495096600805,
+   "ndcg@10_sub": 0.07772383735114607,
+   "queries": 369,
+   "queries_without_relevant": 315,
+   "queries_without_relevant_sub": 288
+  },
+  "combined_profiles | commons_test->songs": {
+   "recall@10": 0.0768621133468678,
+   "ndcg@10": 0.05080411670722083,
+   "ndcg@10_sub": 0.05372295940678885,
+   "queries": 588,
+   "queries_without_relevant": 370,
+   "queries_without_relevant_sub": 363
+  },
+  "combined_profiles | songs->commons_test": {
+   "recall@10": 0.09289644746787604,
+   "ndcg@10": 0.06742875523353942,
+   "ndcg@10_sub": 0.0736954985150098,
+   "queries": 369,
+   "queries_without_relevant": 159,
+   "queries_without_relevant_sub": 149
+  },
+  "combined_profiles | arena_test->songs": {
+   "recall@10": 0.03126270586759628,
+   "ndcg@10": 0.027531920252569748,
+   "ndcg@10_sub": 0.025103650457388327,
+   "queries": 12393,
+   "queries_without_relevant": 8863,
+   "queries_without_relevant_sub": 7831
+  },
+  "combined_profiles | songs->arena_test": {
+   "recall@10": 0.0034076959960187146,
+   "ndcg@10": 0.10591791864914689,
+   "ndcg@10_sub": 0.10501942610434144,
+   "queries": 369,
+   "queries_without_relevant": 315,
+   "queries_without_relevant_sub": 288
+  },
+  "graph_pair_profiles | commons_test->songs": {
+   "recall@10": 0.05530381877521651,
+   "ndcg@10": 0.045418905672850916,
+   "ndcg@10_sub": 0.05205809220583719,
+   "queries": 588,
+   "queries_without_relevant": 370,
+   "queries_without_relevant_sub": 363
+  },
+  "graph_pair_profiles | songs->commons_test": {
+   "recall@10": 0.07666666666666666,
+   "ndcg@10": 0.08195694995895178,
+   "ndcg@10_sub": 0.08649393154642893,
+   "queries": 369,
+   "queries_without_relevant": 159,
+   "queries_without_relevant_sub": 149
+  },
+  "graph_pair_profiles | arena_test->songs": {
+   "recall@10": 0.024657867520548302,
+   "ndcg@10": 0.025486274468425687,
+   "ndcg@10_sub": 0.030312264623821746,
+   "queries": 12393,
+   "queries_without_relevant": 8863,
+   "queries_without_relevant_sub": 7831
+  },
+  "graph_pair_profiles | songs->arena_test": {
+   "recall@10": 0.004507270919347324,
+   "ndcg@10": 0.12103399082239924,
+   "ndcg@10_sub": 0.10013142955460136,
+   "queries": 369,
+   "queries_without_relevant": 315,
+   "queries_without_relevant_sub": 288
+  },
+  "text_pair_profiles | commons_test->songs": {
+   "recall@10": 0.07550641816359571,
+   "ndcg@10": 0.05555464462922708,
+   "ndcg@10_sub": 0.0638923636809031,
+   "queries": 588,
+   "queries_without_relevant": 370,
+   "queries_without_relevant_sub": 363
+  },
+  "text_pair_profiles | songs->commons_test": {
+   "recall@10": 0.10131065759637188,
+   "ndcg@10": 0.0786036614145002,
+   "ndcg@10_sub": 0.08037523193266125,
+   "queries": 369,
+   "queries_without_relevant": 159,
+   "queries_without_relevant_sub": 149
+  },
+  "text_pair_profiles | arena_test->songs": {
+   "recall@10": 0.0465344096785874,
+   "ndcg@10": 0.028202556092200515,
+   "ndcg@10_sub": 0.028237874828242908,
+   "queries": 12393,
+   "queries_without_relevant": 8863,
+   "queries_without_relevant_sub": 7831
+  },
+  "text_pair_profiles | songs->arena_test": {
+   "recall@10": 0.003527265348974751,
+   "ndcg@10": 0.11147257497438481,
+   "ndcg@10_sub": 0.11323276406136994,
+   "queries": 369,
+   "queries_without_relevant": 315,
+   "queries_without_relevant_sub": 288
+  },
+  "linear_profiles | commons_test->songs": {
+   "recall@10": 0.14336816530893703,
+   "ndcg@10": 0.10485613002850912,
+   "ndcg@10_sub": 0.10735925161267565,
+   "queries": 588,
+   "queries_without_relevant": 370,
+   "queries_without_relevant_sub": 363
+  },
+  "linear_profiles | songs->commons_test": {
+   "recall@10": 0.19880725623582765,
+   "ndcg@10": 0.16279604607252135,
+   "ndcg@10_sub": 0.1651221704221698,
+   "queries": 369,
+   "queries_without_relevant": 159,
+   "queries_without_relevant_sub": 149
+  },
+  "linear_profiles | arena_test->songs": {
+   "recall@10": 0.0724246179660672,
+   "ndcg@10": 0.05652940601309508,
+   "ndcg@10_sub": 0.0387723824411676,
+   "queries": 12393,
+   "queries_without_relevant": 8863,
+   "queries_without_relevant_sub": 7831
+  },
+  "linear_profiles | songs->arena_test": {
+   "recall@10": 0.0052243666644818405,
+   "ndcg@10": 0.15817531914665003,
+   "ndcg@10_sub": 0.14395799229452425,
+   "queries": 369,
+   "queries_without_relevant": 315,
+   "queries_without_relevant_sub": 288
+  },
+  "graph_shared | commons_test->songs": {
+   "recall@10": 0.07199056227995786,
+   "ndcg@10": 0.05149886312757657,
+   "ndcg@10_sub": 0.053601366831952796,
+   "queries": 588,
+   "queries_without_relevant": 370,
+   "queries_without_relevant_sub": 363
+  },
+  "graph_shared | songs->commons_test": {
+   "recall@10": 0.11791685563114135,
+   "ndcg@10": 0.08660259209073548,
+   "ndcg@10_sub": 0.08818533028407777,
+   "queries": 369,
+   "queries_without_relevant": 159,
+   "queries_without_relevant_sub": 149
+  },
+  "graph_shared | arena_test->songs": {
+   "recall@10": 0.0462932946151971,
+   "ndcg@10": 0.029390456353259656,
+   "ndcg@10_sub": 0.028248581464221153,
+   "queries": 12393,
+   "queries_without_relevant": 8863,
+   "queries_without_relevant_sub": 7831
+  },
+  "graph_shared | songs->arena_test": {
+   "recall@10": 0.003039754938487993,
+   "ndcg@10": 0.09706529720426386,
+   "ndcg@10_sub": 0.09153649288448808,
+   "queries": 369,
+   "queries_without_relevant": 315,
+   "queries_without_relevant_sub": 288
+  },
+  "text_shared | commons_test->songs": {
+   "recall@10": 0.07157419542740644,
+   "ndcg@10": 0.04612925240974115,
+   "ndcg@10_sub": 0.04597779838834802,
+   "queries": 588,
+   "queries_without_relevant": 370,
+   "queries_without_relevant_sub": 363
+  },
+  "text_shared | songs->commons_test": {
+   "recall@10": 0.10530612244897959,
+   "ndcg@10": 0.0693688295225827,
+   "ndcg@10_sub": 0.07243980606448441,
+   "queries": 369,
+   "queries_without_relevant": 159,
+   "queries_without_relevant_sub": 149
+  },
+  "text_shared | arena_test->songs": {
+   "recall@10": 0.05142284180706724,
+   "ndcg@10": 0.029226893472122966,
+   "ndcg@10_sub": 0.02484683296513529,
+   "queries": 12393,
+   "queries_without_relevant": 8863,
+   "queries_without_relevant_sub": 7831
+  },
+  "text_shared | songs->arena_test": {
+   "recall@10": 0.002280581535140089,
+   "ndcg@10": 0.0827141017717263,
+   "ndcg@10_sub": 0.06377083981655589,
+   "queries": 369,
+   "queries_without_relevant": 315,
+   "queries_without_relevant_sub": 288
+  },
+  "joint_space | commons_test->songs": {
+   "recall@10": 0.09100905652780991,
+   "ndcg@10": 0.06690311055410846,
+   "ndcg@10_sub": 0.0712897673290218,
+   "queries": 588,
+   "queries_without_relevant": 370,
+   "queries_without_relevant_sub": 363
+  },
+  "joint_space | songs->commons_test": {
+   "recall@10": 0.08984126984126985,
+   "ndcg@10": 0.06149168582530236,
+   "ndcg@10_sub": 0.06302363991651473,
+   "queries": 369,
+   "queries_without_relevant": 159,
+   "queries_without_relevant_sub": 149
+  },
+  "joint_space | arena_test->songs": {
+   "recall@10": 0.04658906946308169,
+   "ndcg@10": 0.034837713169361906,
+   "ndcg@10_sub": 0.03492576538062355,
+   "queries": 12393,
+   "queries_without_relevant": 8863,
+   "queries_without_relevant_sub": 7831
+  },
+  "joint_space | songs->arena_test": {
+   "recall@10": 0.002060661557340373,
+   "ndcg@10": 0.0645141471305742,
+   "ndcg@10_sub": 0.059269134304540644,
+   "queries": 369,
+   "queries_without_relevant": 315,
+   "queries_without_relevant_sub": 288
+  },
+  "graph_profiles_top10 | commons_test->songs": {
+   "recall@10": 0.07393689127026956,
+   "ndcg@10": 0.05697798935583018,
+   "ndcg@10_sub": 0.06596039298439912,
+   "queries": 588,
+   "queries_without_relevant": 370,
+   "queries_without_relevant_sub": 363,
+   "ties": {
+    "zero_similarity": 0.5730693361355382,
+    "tie_at_rank_10": 0.33843537414965985
+   }
+  },
+  "graph_profiles_top10 | songs->commons_test": {
+   "recall@10": 0.10001709401709401,
+   "ndcg@10": 0.07938440332683394,
+   "ndcg@10_sub": 0.08555962282853163,
+   "queries": 369,
+   "queries_without_relevant": 159,
+   "queries_without_relevant_sub": 149,
+   "ties": {
+    "zero_similarity": 0.5730693361355382,
+    "tie_at_rank_10": 0.15176151761517614
+   }
+  },
+  "graph_profiles_top10 | arena_test->songs": {
+   "recall@10": 0.05124151265794325,
+   "ndcg@10": 0.0351573020177279,
+   "ndcg@10_sub": 0.03545112352331141,
+   "queries": 12393,
+   "queries_without_relevant": 8863,
+   "queries_without_relevant_sub": 7831,
+   "ties": {
+    "zero_similarity": 0.5798714502920064,
+    "tie_at_rank_10": 0.3289760348583878
+   }
+  },
+  "graph_profiles_top10 | songs->arena_test": {
+   "recall@10": 0.0047138668889964526,
+   "ndcg@10": 0.16478700795831377,
+   "ndcg@10_sub": 0.13971769664607617,
+   "queries": 369,
+   "queries_without_relevant": 315,
+   "queries_without_relevant_sub": 288,
+   "ties": {
+    "zero_similarity": 0.5798714502920064,
+    "tie_at_rank_10": 0.1842818428184282
+   }
+  },
+  "text_profiles_top10 | commons_test->songs": {
+   "recall@10": 0.10413979047276403,
+   "ndcg@10": 0.06957836521238303,
+   "ndcg@10_sub": 0.07087880905621756,
+   "queries": 588,
+   "queries_without_relevant": 370,
+   "queries_without_relevant_sub": 363,
+   "ties": {
+    "zero_similarity": 0.6827977803587559,
+    "tie_at_rank_10": 0.20578231292517007
+   }
+  },
+  "text_profiles_top10 | songs->commons_test": {
+   "recall@10": 0.111282400139543,
+   "ndcg@10": 0.08416882835454584,
+   "ndcg@10_sub": 0.08672584717257123,
+   "queries": 369,
+   "queries_without_relevant": 159,
+   "queries_without_relevant_sub": 149,
+   "ties": {
+    "zero_similarity": 0.6827977803587559,
+    "tie_at_rank_10": 0.13008130081300814
+   }
+  },
+  "text_profiles_top10 | arena_test->songs": {
+   "recall@10": 0.09070057816874574,
+   "ndcg@10": 0.04739027850468418,
+   "ndcg@10_sub": 0.04536055493259542,
+   "queries": 12393,
+   "queries_without_relevant": 8863,
+   "queries_without_relevant_sub": 7831,
+   "ties": {
+    "zero_similarity": 0.6695326083414953,
+    "tie_at_rank_10": 0.19623981279754701
+   }
+  },
+  "text_profiles_top10 | songs->arena_test": {
+   "recall@10": 0.004418083111627608,
+   "ndcg@10": 0.14667472138846632,
+   "ndcg@10_sub": 0.12985730076316426,
+   "queries": 369,
+   "queries_without_relevant": 315,
+   "queries_without_relevant_sub": 288,
+   "ties": {
+    "zero_similarity": 0.6695326083414953,
+    "tie_at_rank_10": 0.26558265582655827
+   }
+  },
+  "combined_profiles_top10 | commons_test->songs": {
+   "recall@10": 0.09530587464343535,
+   "ndcg@10": 0.06768391550205399,
+   "ndcg@10_sub": 0.06875693949830675,
+   "queries": 588,
+   "queries_without_relevant": 370,
+   "queries_without_relevant_sub": 363,
+   "ties": {
+    "zero_similarity": 0.8841647770219199,
+    "tie_at_rank_10": 0.7006802721088435
+   }
+  },
+  "combined_profiles_top10 | songs->commons_test": {
+   "recall@10": 0.10819576719576719,
+   "ndcg@10": 0.08442921902869886,
+   "ndcg@10_sub": 0.09057732669136404,
+   "queries": 369,
+   "queries_without_relevant": 159,
+   "queries_without_relevant_sub": 149,
+   "ties": {
+    "zero_similarity": 0.8841647770219199,
+    "tie_at_rank_10": 0.24932249322493225
+   }
+  },
+  "combined_profiles_top10 | arena_test->songs": {
+   "recall@10": 0.07306065920230224,
+   "ndcg@10": 0.04274617143979035,
+   "ndcg@10_sub": 0.03791208590471753,
+   "queries": 12393,
+   "queries_without_relevant": 8863,
+   "queries_without_relevant_sub": 7831,
+   "ties": {
+    "zero_similarity": 0.8722766611189069,
+    "tie_at_rank_10": 0.6882110869038973
+   }
+  },
+  "combined_profiles_top10 | songs->arena_test": {
+   "recall@10": 0.004513224718599099,
+   "ndcg@10": 0.15118721890008752,
+   "ndcg@10_sub": 0.13767046368633748,
+   "queries": 369,
+   "queries_without_relevant": 315,
+   "queries_without_relevant_sub": 288,
+   "ties": {
+    "zero_similarity": 0.8722766611189069,
+    "tie_at_rank_10": 0.18157181571815717
+   }
+  },
+  "linear_profiles_top10 | commons_test->songs": {
+   "recall@10": 0.13264113749475323,
+   "ndcg@10": 0.09565890793389056,
+   "ndcg@10_sub": 0.09347761960822275,
+   "queries": 588,
+   "queries_without_relevant": 370,
+   "queries_without_relevant_sub": 363,
+   "ties": {
+    "zero_similarity": 0.7493271021145586,
+    "tie_at_rank_10": 0.6122448979591837
+   }
+  },
+  "linear_profiles_top10 | songs->commons_test": {
+   "recall@10": 0.16779516250944823,
+   "ndcg@10": 0.13514981033717888,
+   "ndcg@10_sub": 0.13871145943342944,
+   "queries": 369,
+   "queries_without_relevant": 159,
+   "queries_without_relevant_sub": 149,
+   "ties": {
+    "zero_similarity": 0.7493271021145586,
+    "tie_at_rank_10": 0.5284552845528455
+   }
+  },
+  "linear_profiles_top10 | arena_test->songs": {
+   "recall@10": 0.06546295152423078,
+   "ndcg@10": 0.04319539994483234,
+   "ndcg@10_sub": 0.031139291410629516,
+   "queries": 12393,
+   "queries_without_relevant": 8863,
+   "queries_without_relevant_sub": 7831,
+   "ties": {
+    "zero_similarity": 0.7567415559574784,
+    "tie_at_rank_10": 0.5878318405551521
+   }
+  },
+  "linear_profiles_top10 | songs->arena_test": {
+   "recall@10": 0.0026546644107183874,
+   "ndcg@10": 0.07578668578644795,
+   "ndcg@10_sub": 0.07039184919759342,
+   "queries": 369,
+   "queries_without_relevant": 315,
+   "queries_without_relevant_sub": 288,
+   "ties": {
+    "zero_similarity": 0.7567415559574784,
+    "tie_at_rank_10": 0.4823848238482385
+   }
+  },
+  "gemini_profiles | commons_test->songs": {
+   "recall@10": 0.09149823537977883,
+   "ndcg@10": 0.054377835988091545,
+   "ndcg@10_sub": 0.05834880112499489,
+   "queries": 588,
+   "queries_without_relevant": 370,
+   "queries_without_relevant_sub": 363,
+   "ties": {
+    "zero_similarity": 0.8685083789613406,
+    "tie_at_rank_10": 0.4523809523809524
+   }
+  },
+  "gemini_profiles | songs->commons_test": {
+   "recall@10": 0.08014739229024943,
+   "ndcg@10": 0.05779386189905402,
+   "ndcg@10_sub": 0.05960869428440183,
+   "queries": 369,
+   "queries_without_relevant": 159,
+   "queries_without_relevant_sub": 149,
+   "ties": {
+    "zero_similarity": 0.8685083789613406,
+    "tie_at_rank_10": 0.2140921409214092
+   }
+  },
+  "gemma_profiles | commons_test->songs": {
+   "recall@10": 0.0745385004154567,
+   "ndcg@10": 0.06030008119871134,
+   "ndcg@10_sub": 0.06560512406286705,
+   "queries": 588,
+   "queries_without_relevant": 370,
+   "queries_without_relevant_sub": 363,
+   "ties": {
+    "zero_similarity": 0.8312178529948565,
+    "tie_at_rank_10": 0.3877551020408163
+   }
+  },
+  "gemma_profiles | songs->commons_test": {
+   "recall@10": 0.08973137973137972,
+   "ndcg@10": 0.07010527239599725,
+   "ndcg@10_sub": 0.07647557786373847,
+   "queries": 369,
+   "queries_without_relevant": 159,
+   "queries_without_relevant_sub": 149,
+   "ties": {
+    "zero_similarity": 0.8312178529948565,
+    "tie_at_rank_10": 0.1897018970189702
+   }
+  }
+ }
+}

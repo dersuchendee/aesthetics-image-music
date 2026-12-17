@@ -1,0 +1,102 @@
+{
+ "seed": "aesthetics-kg",
+ "ratio": {
+  "train": 0.7,
+  "val": 0.15,
+  "test": 0.15
+ },
+ "songs_with_features": 1956,
+ "artist_groups": 1255,
+ "largest_group_songs": 88,
+ "held_out": {
+  "with_images": [
+   "christmas",
+   "hyperpop",
+   "mad-scientist",
+   "psychobilly",
+   "rockabilly"
+  ],
+  "without_images": [
+   "dark-aero",
+   "dollette",
+   "glitchbreak",
+   "manguebeat",
+   "new-rave",
+   "northern-soul",
+   "pink-parisian",
+   "preachers-daughter",
+   "raygun-gothic",
+   "romantic-italian"
+  ],
+  "test_songs": 88,
+  "test_songs_per_aesthetic": {
+   "christmas": 7,
+   "dark-aero": 2,
+   "dollette": 1,
+   "glitchbreak": 4,
+   "hyperpop": 7,
+   "mad-scientist": 7,
+   "manguebeat": 8,
+   "new-rave": 10,
+   "northern-soul": 6,
+   "pink-parisian": 4,
+   "preachers-daughter": 5,
+   "psychobilly": 7,
+   "raygun-gothic": 5,
+   "rockabilly": 9,
+   "romantic-italian": 6
+  },
+  "groups_moved_to_test": 72,
+  "other_songs_moved_with_them": 14,
+  "left_out_songs_with_features": 23
+ },
+ "train": {
+  "songs": 1281,
+  "groups": 703,
+  "artists": 865,
+  "aesthetics": 207
+ },
+ "val": {
+  "songs": 277,
+  "groups": 243,
+  "artists": 272,
+  "aesthetics": 138,
+  "aesthetics_unseen_in_training": 0,
+  "songs_with_only_unseen_aesthetics": 0,
+  "aesthetics_shared_with_commons": 34
+ },
+ "test": {
+  "songs": 375,
+  "groups": 309,
+  "artists": 353,
+  "aesthetics": 163,
+  "aesthetics_unseen_in_training": 16,
+  "songs_with_only_unseen_aesthetics": 84,
+  "aesthetics_shared_with_commons": 44
+ },
+ "aesthetics_only_outside_training": [
+  "christmas",
+  "dark-aero",
+  "dollette",
+  "glitchbreak",
+  "hyperpop",
+  "mad-scientist",
+  "manguebeat",
+  "new-rave",
+  "northern-soul",
+  "pc-music",
+  "pink-parisian",
+  "preachers-daughter",
+  "psychobilly",
+  "raygun-gothic",
+  "rockabilly",
+  "romantic-italian"
+ ],
+ "graph_songs_without_features": {
+  "graph": 1143,
+  "val": 45,
+  "left out": 82,
+  "train": 157,
+  "test": 53
+ }
+}

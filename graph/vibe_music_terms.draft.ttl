@@ -1,0 +1,40 @@
+# DRAFT, for review: music terms for the Vibe Ontology (2026-11-16).
+# Goes with music/ and step 7 of graph/clean_kg.py.
+#
+# The song-artist link uses the ontology's role pattern, as asked: an artist is an agent that has the
+# ArtistRole. The ontology has vibe:ArtistRole (a vibe:Role, a dul:Role) but no "has role" property and no
+# instance of the role, so both are added here. DUL already has dul:hasRole (dul:Object -> dul:Role);
+# vibe:hasRole specialises it, so DUL reasoning still applies.
+#
+# A role alone does not say whose song it is, so the song also points to its artists with vibe:hasArtist.
+# The alternative, a reified credit node per song and artist (song, agent, role, like vibe:TimeIndexedRole
+# does for platforms), is heavier and only pays off for several roles per song (composer, producer, featured
+# artist); the wiki gives one undifferentiated credit.
+#
+# Links to MusicBrainz reuse skos:exactMatch (https://musicbrainz.org/recording/{id}, .../artist/{id}).
+# Labels in English and Italian; nl, ru and ja are still to add, as for the other terms.
+
+@prefix vibe: <https://w3id.org/vibe-ontology/> .
+@prefix dul:  <http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+vibe:artist a owl:NamedIndividual , vibe:ArtistRole ;
+    rdfs:label "artist"@en , "artista"@it ;
+    rdfs:comment "The role of an agent who performs or records music, as credited for a song."@en ;
+    rdfs:comment "Il ruolo di un agente che esegue o registra musica, come accreditato per una canzone."@it .
+
+vibe:hasRole a owl:ObjectProperty ;
+    rdfs:subPropertyOf dul:hasRole ;
+    rdfs:domain vibe:Agent ;
+    rdfs:range vibe:Role ;
+    rdfs:label "has role"@en , "ha ruolo"@it ;
+    rdfs:comment "Relates an Agent to a Role it plays, e.g. vibe:artist for musicians."@en ;
+    rdfs:comment "Collega un Agente a un Ruolo che svolge, per esempio vibe:artist per i musicisti."@it .
+
+vibe:hasArtist a owl:ObjectProperty ;
+    rdfs:domain vibe:MusicWork ;
+    rdfs:range vibe:Agent ;
+    rdfs:label "has artist"@en , "ha artista"@it ;
+    rdfs:comment "Relates a MusicWork to an Agent credited as its artist. The agent has the role vibe:artist."@en ;
+    rdfs:comment "Collega un'Opera musicale a un Agente accreditato come suo artista. L'agente ha il ruolo vibe:artist."@it .

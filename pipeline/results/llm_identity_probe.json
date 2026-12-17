@@ -1,0 +1,12 @@
+{
+ "songs": 100,
+ "held_out": 23,
+ "with title and artist": {
+  "mrr": 0.6152771831478503,
+  "hits@10": 0.75
+ },
+ "descriptors only": {
+  "mrr": 0.09567997679497178,
+  "hits@10": 0.15
+ }
+}

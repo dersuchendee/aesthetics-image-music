@@ -1,0 +1,16 @@
+method,direction,queries,mean_rank_1,mean_random,mean_top_k,share_4_or_5
+combined_profiles,commons_test->songs,4,1.8,,1.8,0.0
+combined_profiles,songs->commons_test,14,1.643,,1.857,0.0
+gemini_profiles,songs->commons_test,14,1.907,,1.907,0.0
+gemma_profiles,songs->commons_test,14,1.993,,1.993,0.071
+graph_profiles,commons_test->songs,4,3.05,,3.05,0.25
+graph_profiles,songs->commons_test,14,2.2,,2.0,0.036
+graph_shared,commons_test->songs,4,3.0,,3.0,0.25
+graph_shared,songs->commons_test,14,2.014,,1.991,0.0
+linear_profiles,songs->commons_test,14,1.857,,1.857,0.0
+random,commons_test->songs,4,,1.15,1.15,0.0
+random,songs->commons_test,14,,1.643,1.643,0.071
+text_profiles,commons_test->songs,4,1.95,,1.95,0.0
+text_profiles,songs->commons_test,14,1.829,,1.819,0.0
+text_shared,commons_test->songs,4,2.15,,2.15,0.25
+text_shared,songs->commons_test,14,1.571,,1.575,0.0

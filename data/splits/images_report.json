@@ -1,0 +1,60 @@
+{
+ "seed": "aesthetics-kg",
+ "ratio": {
+  "train": 0.7,
+  "val": 0.15,
+  "test": 0.15
+ },
+ "check": {
+  "pool": 4448,
+  "labels_dropped": 8,
+  "images_dropped_by_label": 372,
+  "images_dropped_by_sample": 0,
+  "images_losing_one_label": 1
+ },
+ "commons_images": 4076,
+ "groups": 2380,
+ "largest_group": 91,
+ "near_duplicate_pairs": 24,
+ "held_out": {
+  "aesthetics_with_commons_images": [
+   "hyperpop",
+   "mad-scientist",
+   "psychobilly",
+   "raygun-gothic",
+   "rockabilly"
+  ],
+  "test_images": 45,
+  "groups_moved_to_test": 29,
+  "left_out": 6
+ },
+ "train": {
+  "images": 2899,
+  "groups": 1344,
+  "aesthetics": 329
+ },
+ "val": {
+  "images": 557,
+  "groups": 507,
+  "aesthetics": 242,
+  "aesthetics_unseen_in_training": 0,
+  "aesthetics_shared_with_song_test": 77
+ },
+ "test": {
+  "images": 614,
+  "groups": 529,
+  "aesthetics": 251,
+  "aesthetics_unseen_in_training": 5,
+  "aesthetics_shared_with_song_test": 80
+ },
+ "arena": {
+  "images": 32997,
+  "test": 14500,
+  "excluded_as_commons_train_or_val_copies": 0,
+  "over_cap": 18497,
+  "per_channel": 50,
+  "aesthetics": 50,
+  "aesthetics_unseen_in_commons_training": 20,
+  "aesthetics_shared_with_song_test": 13
+ }
+}

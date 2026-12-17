@@ -1,0 +1,25 @@
+{
+ "raters": [
+  "rater_1",
+  "rater_2",
+  "rater_4",
+  "rater_5",
+  "rater_6"
+ ],
+ "pairs_rated": 183,
+ "mean_rating": {
+  "rater_1": 2.13,
+  "rater_2": 1.54,
+  "rater_4": 1.81,
+  "rater_5": 1.88,
+  "rater_6": 2.04
+ },
+ "pairs_rated_by_2_or_more": 183,
+ "krippendorff_alpha_ordinal": 0.4270716000054786,
+ "anchors": {
+  "pairs": 8,
+  "rated_twice": 38,
+  "mean_abs_difference": 0.579,
+  "same_rating": 0.605
+ }
+}

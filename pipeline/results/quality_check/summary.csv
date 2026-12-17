@@ -1,0 +1,5 @@
+method,evidence,checked,yes,partly,no,share_yes,share_yes_or_partly
+M1,motif (clip),9,7,0,2,0.778,0.778
+M1,motif (owlv2),111,91,4,16,0.82,0.856
+gemini,explanation (image),40,37,1,2,0.925,0.95
+gemma,explanation (image),40,38,0,2,0.95,0.95

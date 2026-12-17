@@ -1,0 +1,35 @@
+{
+ "source": "data/kg/aesthetics-kg.clean.ttl",
+ "triples_before": 248450,
+ "triples_after": 240345,
+ "songs_removed": {
+  "left out": 104,
+  "test": 428,
+  "val": 318
+ },
+ "song_nodes_shared_with_a_kept_row": 0,
+ "artists_removed": 624,
+ "artist_list_associations_removed": 649,
+ "triples_removed_by_property": {
+  "type": 2127,
+  "label": 2123,
+  "hasMember": 1555,
+  "prefLabel": 1474,
+  "exactMatch": 1388,
+  "hasRelatedWork": 943,
+  "hasArtist": 883,
+  "comment": 649,
+  "associationDimension": 649,
+  "withEntity": 649,
+  "forAesthetic": 649,
+  "hasRole": 624,
+  "sameAs": 65,
+  "hasIconicFigure": 64,
+  "hasCreator": 11
+ },
+ "songs_left": 2406,
+ "training_sound_links_added": 652,
+ "wiki_sound_links": 1101,
+ "held_out_aesthetics": 15,
+ "held_out_aesthetics_artist_list_links_kept": 86
+}

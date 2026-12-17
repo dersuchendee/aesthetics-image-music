@@ -1,0 +1,51 @@
+{
+ "Commons": {
+  "images": 30,
+  "recorded_fits": {
+   "skipped": 8,
+   "yes": 19,
+   "partly": 2,
+   "no": 1
+  },
+  "m4_fits": {
+   "skipped": 10,
+   "yes": 9,
+   "partly": 5,
+   "no": 6
+  },
+  "both_answered": 20,
+  "cross": {
+   "recorded yes / M4 yes": 9,
+   "recorded yes / M4 partly": 3,
+   "recorded partly / M4 partly": 2,
+   "recorded yes / M4 no": 5,
+   "recorded no / M4 no": 1
+  }
+ },
+ "Are.na": {
+  "images": 30,
+  "recorded_fits": {
+   "yes": 14,
+   "skipped": 9,
+   "no": 4,
+   "partly": 3
+  },
+  "m4_fits": {
+   "yes": 10,
+   "skipped": 10,
+   "no": 6,
+   "partly": 4
+  },
+  "both_answered": 20,
+  "cross": {
+   "recorded yes / M4 yes": 7,
+   "recorded yes / M4 no": 4,
+   "recorded yes / M4 partly": 3,
+   "recorded no / M4 yes": 2,
+   "recorded no / M4 no": 1,
+   "recorded partly / M4 no": 1,
+   "recorded partly / M4 yes": 1,
+   "recorded partly / M4 partly": 1
+  }
+ }
+}

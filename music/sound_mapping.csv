@@ -1,0 +1,27 @@
+node,label,class,feature,rule
+music-genre/pop,pop,MusicGenre,hl.genre_rosamerica.pop,probability
+music-genre/rock,rock,MusicGenre,hl.genre_rosamerica.roc,probability
+music-genre/dance,dance,MusicGenre,hl.genre_rosamerica.dan,probability
+music-genre/hip-hop,hip hop,MusicGenre,hl.genre_rosamerica.hip,probability
+music-genre/rhythm-and-blues,rhythm and blues,MusicGenre,hl.genre_rosamerica.rhy,probability
+music-genre/classical,classical,MusicGenre,hl.genre_rosamerica.cla,probability
+music-genre/jazz,jazz,MusicGenre,hl.genre_rosamerica.jaz,probability
+sound/happy,happy,SoundQuality,hl.mood_happy.happy,probability
+sound/sad,sad,SoundQuality,hl.mood_sad.sad,probability
+sound/aggressive,aggressive,SoundQuality,hl.mood_aggressive.aggressive,probability
+sound/relaxed,relaxed,SoundQuality,hl.mood_relaxed.relaxed,probability
+sound/party,party,SoundQuality,hl.mood_party.party,probability
+sound/acoustic,acoustic,SoundQuality,hl.mood_acoustic.acoustic,probability
+sound/electronic,electronic,SoundQuality,hl.mood_electronic.electronic,probability
+sound/danceable,danceable,SoundQuality,hl.danceability.danceable,probability
+sound/vocal,vocal,SoundQuality,hl.voice_instrumental.voice,probability
+sound/instrumental,instrumental,SoundQuality,hl.voice_instrumental.instrumental,probability
+sound/female-voice,female voice,SoundQuality,hl.gender.female,probability
+sound/male-voice,male voice,SoundQuality,hl.gender.male,probability
+sound/bright-timbre,bright timbre,SoundQuality,hl.timbre.bright,probability
+sound/dark-timbre,dark timbre,SoundQuality,hl.timbre.dark,probability
+sound/major-key,major key,SoundQuality,tonal.key_scale,= 1
+sound/minor-key,minor key,SoundQuality,tonal.key_scale,= 0
+sound/slow-tempo,slow tempo,SoundQuality,rhythm.bpm,< 100
+sound/moderate-tempo,moderate tempo,SoundQuality,rhythm.bpm,100 to 130
+sound/fast-tempo,fast tempo,SoundQuality,rhythm.bpm,> 130

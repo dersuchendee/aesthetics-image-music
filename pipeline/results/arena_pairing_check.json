@@ -1,0 +1,143 @@
+{
+ "pairs": 85,
+ "answers": {
+  "fits": 59,
+  "partly": 12,
+  "does not fit": 10,
+  "cannot tell": 4
+ },
+ "share": {
+  "fits": 0.694,
+  "partly": 0.141,
+  "does not fit": 0.118,
+  "cannot tell": 0.047
+ },
+ "reciprocal_rank": {
+  "M4": {
+   "fits": {
+    "pairs": 59,
+    "mean": 0.322
+   },
+   "partly": {
+    "pairs": 12,
+    "mean": 0.061
+   },
+   "does not fit": {
+    "pairs": 10,
+    "mean": 0.01
+   },
+   "cannot tell": {
+    "pairs": 4,
+    "mean": 0.064
+   }
+  },
+  "CLIP + graph smoothing": {
+   "fits": {
+    "pairs": 59,
+    "mean": 0.317
+   },
+   "partly": {
+    "pairs": 12,
+    "mean": 0.043
+   },
+   "does not fit": {
+    "pairs": 10,
+    "mean": 0.006
+   },
+   "cannot tell": {
+    "pairs": 4,
+    "mean": 0.064
+   }
+  },
+  "CLIP prompts": {
+   "fits": {
+    "pairs": 59,
+    "mean": 0.327
+   },
+   "partly": {
+    "pairs": 12,
+    "mean": 0.027
+   },
+   "does not fit": {
+    "pairs": 10,
+    "mean": 0.006
+   },
+   "cannot tell": {
+    "pairs": 4,
+    "mean": 0.086
+   }
+  },
+  "Linear classifier": {
+   "fits": {
+    "pairs": 59,
+    "mean": 0.198
+   },
+   "partly": {
+    "pairs": 12,
+    "mean": 0.058
+   },
+   "does not fit": {
+    "pairs": 10,
+    "mean": 0.055
+   },
+   "cannot tell": {
+    "pairs": 4,
+    "mean": 0.045
+   }
+  },
+  "M2": {
+   "fits": {
+    "pairs": 59,
+    "mean": 0.082
+   },
+   "partly": {
+    "pairs": 12,
+    "mean": 0.019
+   },
+   "does not fit": {
+    "pairs": 10,
+    "mean": 0.018
+   },
+   "cannot tell": {
+    "pairs": 4,
+    "mean": 0.015
+   }
+  },
+  "Gemini": {
+   "fits": {
+    "pairs": 59,
+    "mean": 0.595
+   },
+   "partly": {
+    "pairs": 12,
+    "mean": 0.341
+   },
+   "does not fit": {
+    "pairs": 10,
+    "mean": 0.172
+   },
+   "cannot tell": {
+    "pairs": 4,
+    "mean": 0.257
+   }
+  },
+  "Gemma": {
+   "fits": {
+    "pairs": 59,
+    "mean": 0.563
+   },
+   "partly": {
+    "pairs": 12,
+    "mean": 0.18
+   },
+   "does not fit": {
+    "pairs": 10,
+    "mean": 0.072
+   },
+   "cannot tell": {
+    "pairs": 4,
+    "mean": 0.049
+   }
+  }
+ }
+}

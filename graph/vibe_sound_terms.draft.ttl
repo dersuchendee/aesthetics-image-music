@@ -1,0 +1,57 @@
+# DRAFT, for review: sound terms for the Vibe Ontology (2026-11-20).
+# Goes with music/sound_mapping.csv and method S0 (matching a song's AcousticBrainz descriptors to graph concepts).
+#
+# AcousticBrainz describes a song with classifier outputs (genre, mood, danceability, voice, timbre) and numbers
+# (tempo, key). The ontology had no class these could map to, so:
+#
+# New terms
+#   vibe:MusicGenre        class, a dul:Concept: pop, rock, dance, hip hop, rhythm and blues, classical, jazz
+#   vibe:SoundQuality      class, a dul:Concept: moods, danceability, acoustic/electronic, voice/instrumental,
+#                          female/male voice, bright/dark timbre, major/minor key, slow/moderate/fast tempo
+#   vibe:genreDimension, vibe:soundDimension
+#                          association dimensions of the links from an aesthetic to these concepts
+#   vibe:associationWeight RepresentativeAssociation -> xsd:decimal, how strong a link estimated from data is
+#
+# Reused
+#   skos:notation          on each concept: the AcousticBrainz feature it maps to (hl.mood_sad.sad,
+#                          hl.genre_rosamerica.roc); tempo and key are mapped by a rule (music/sound_mapping.csv)
+#   prov:wasDerivedFrom    on each association: where it comes from, the aesthetic's wiki page (genres its music
+#                          section names) or the training songs of a split (estimated, with a weight)
+#
+# The concepts themselves are KG data under resource/music-genre/ and resource/sound/, listed in
+# music/sound_mapping.csv. Aesthetics link to them as to colours and motifs: vibe:hasMember plus a
+# vibe:RepresentativeAssociation with one of the two dimensions.
+# Labels in English and Italian; nl, ru and ja are still to add, as for the other terms.
+
+@prefix vibe: <https://w3id.org/vibe-ontology/> .
+@prefix dul:  <http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+
+vibe:MusicGenre a owl:Class ;
+    rdfs:subClassOf dul:Concept ;
+    rdfs:label "Music Genre"@en , "Genere musicale"@it ;
+    rdfs:comment "A conventional category of music, sharing style, instrumentation or tradition (rock, jazz, hip hop). Aesthetics link to the genres their music is described with; audio classifiers estimate how much a song belongs to each."@en ;
+    rdfs:comment "Una categoria convenzionale di musica, accomunata da stile, strumentazione o tradizione (rock, jazz, hip hop). Le estetiche sono collegate ai generi con cui viene descritta la loro musica; i classificatori audio stimano quanto una canzone appartiene a ciascuno."@it .
+
+vibe:SoundQuality a owl:Class ;
+    rdfs:subClassOf dul:Concept ;
+    rdfs:label "Sound Quality"@en , "Qualità sonora"@it ;
+    rdfs:comment "A perceivable character of music that audio descriptors can estimate: a mood (sad, happy, aggressive, relaxed, party), danceability, an acoustic or electronic sound, voice or instrumental, a female or male voice, bright or dark timbre, a major or minor key, a slow, moderate or fast tempo. A concept that classifies songs, not a dul:Quality of one song."@en ;
+    rdfs:comment "Un carattere percepibile della musica che i descrittori audio possono stimare: un'atmosfera (triste, allegra, aggressiva, rilassata, festosa), la ballabilità, un suono acustico o elettronico, voce o strumentale, una voce femminile o maschile, un timbro brillante o scuro, una tonalità maggiore o minore, un tempo lento, moderato o veloce. Un concetto che classifica le canzoni, non una dul:Quality di una singola canzone."@it .
+
+vibe:genreDimension a owl:NamedIndividual ;
+    rdfs:label "genre dimension"@en , "dimensione del genere"@it ;
+    rdfs:comment "The association dimension of links from an aesthetic to a vibe:MusicGenre."@en .
+
+vibe:soundDimension a owl:NamedIndividual ;
+    rdfs:label "sound dimension"@en , "dimensione sonora"@it ;
+    rdfs:comment "The association dimension of links from an aesthetic to a vibe:SoundQuality."@en .
+
+vibe:associationWeight a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:domain vibe:RepresentativeAssociation ;
+    rdfs:range xsd:decimal ;
+    rdfs:label "association weight"@en , "peso dell'associazione"@it ;
+    rdfs:comment "How strongly an association holds when it is estimated from data, e.g. how much more an aesthetic's training songs are sad than songs overall. Associations taken from a source text (the wiki) have none."@en ;
+    rdfs:comment "Quanto è forte un'associazione stimata dai dati, per esempio quanto le canzoni di addestramento di un'estetica sono più tristi delle canzoni in generale. Le associazioni tratte da un testo (la wiki) non ne hanno."@it .

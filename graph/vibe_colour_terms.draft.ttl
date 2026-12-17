@@ -1,0 +1,80 @@
+# DRAFT, for review: colour terms for the Vibe Ontology (2026-11-13).
+# Goes with graph/colour_list.py and data/kg/colour_review.xlsx.
+#
+# Changes to existing terms
+#   vibe:ColorPalette  now rdfs:subClassOf vibe:Collection, so a palette lists its colours with vibe:hasMember.
+#                      REMOVE its current rdfs:subClassOf dul:Quality: DUL declares dul:Object disjoint with
+#                      dul:Quality, and vibe:Collection is a dul:Collection, a dul:SocialObject, a dul:Object.
+#                      Kept as it was: the class name, label, comment and vibe:hasColorPalette
+#                      (vibe:Aesthetic -> vibe:ColorPalette).
+#
+# New terms
+#   vibe:ColorEffect   class: metallic, chrome, holographic, iridescent
+#   vibe:foodDimension the association dimension of FoodItem links, used in the KG but not defined
+#   vibe:hexCode       Color -> "#rrggbb"
+#   vibe:lightness, vibe:saturation, vibe:maxColours, vibe:harmony
+#                      ColorPalette -> value, for palettes that are a quality of the whole set
+#                      ("dark", "PC-98 palette", "dissonant colours")
+#
+# Aesthetics link to colours, palettes and effects as they link to colours now: vibe:hasMember plus a
+# vibe:RepresentativeAssociation with vibe:colorDimension. Palettes also get vibe:hasColorPalette.
+# Labels and comments are in English and Italian; nl, ru and ja are still to add, as for the other terms.
+
+@prefix vibe: <https://w3id.org/vibe-ontology/> .
+@prefix dul:  <http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+
+vibe:ColorPalette a owl:Class ;
+    rdfs:subClassOf vibe:Collection ;
+    rdfs:label "Color Palette"@en , "Palette di colori"@it ;
+    rdfs:comment "A structured set of colors associated through recurrent co-occurrence, design conventions, or perceptual harmony, often contributing to the visual identity of an aesthetic."@en ;
+    rdfs:comment "Its colors are related with vibe:hasMember when they are known (pastels: pastel pink, baby pink, lavender ...). A palette defined by a quality of the whole set (dark, highly saturated, at most 16 colors, dissonant) is described with vibe:lightness, vibe:saturation, vibe:maxColours and vibe:harmony instead."@en ;
+    rdfs:comment "Un insieme strutturato di colori associati per co-occorrenza ricorrente, convenzioni di design o armonia percettiva, che contribuisce spesso all'identità visiva di un'estetica."@it .
+
+# Missing from the ontology but used by 99 associations (vibe:associationDimension) in the KG
+vibe:foodDimension a owl:NamedIndividual ;
+    rdfs:label "food dimension"@en , "dimensione del cibo"@it .
+
+vibe:ColorEffect a owl:Class ;
+    rdfs:subClassOf dul:Quality ;
+    owl:disjointWith vibe:Color ;
+    rdfs:label "Color Effect"@en , "Effetto cromatico"@it ;
+    rdfs:comment "A surface look that changes how colors appear, such as metallic, chrome, holographic or iridescent. It is not a color itself: a holographic surface shows many colors depending on the angle."@en ;
+    rdfs:comment "Un aspetto della superficie che cambia il modo in cui appaiono i colori, come metallico, cromato, olografico o iridescente. Non è un colore: una superficie olografica mostra colori diversi a seconda dell'angolo."@it .
+
+vibe:hexCode a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:domain vibe:Color ;
+    rdfs:range xsd:string ;
+    rdfs:label "hex code"@en , "codice esadecimale"@it ;
+    rdfs:comment "The sRGB value of the color as #rrggbb, e.g. #87ae73 for sage green."@en ;
+    rdfs:comment "Il valore sRGB del colore nella forma #rrggbb, per esempio #87ae73 per sage green."@it .
+
+vibe:lightness a owl:DatatypeProperty ;
+    rdfs:domain vibe:ColorPalette ;
+    rdfs:range [ a rdfs:Datatype ; owl:oneOf ( "low" "medium" "high" ) ] ;
+    rdfs:label "lightness"@en , "luminosità"@it ;
+    rdfs:comment "How light the colors of the palette are: low (dark, somber), medium or high (pastels, soft neutrals)."@en ;
+    rdfs:comment "Quanto sono chiari i colori della palette: low (scuri), medium o high (pastelli, neutri tenui)."@it .
+
+vibe:saturation a owl:DatatypeProperty ;
+    rdfs:domain vibe:ColorPalette ;
+    rdfs:range [ a rdfs:Datatype ; owl:oneOf ( "low" "medium" "high" ) ] ;
+    rdfs:label "saturation"@en , "saturazione"@it ;
+    rdfs:comment "How saturated the colors of the palette are: low (muted, somber), medium or high (intense, neon)."@en ;
+    rdfs:comment "Quanto sono saturi i colori della palette: low (spenti), medium o high (intensi, neon)."@it .
+
+vibe:maxColours a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:domain vibe:ColorPalette ;
+    rdfs:range xsd:positiveInteger ;
+    rdfs:label "maximum number of colours"@en , "numero massimo di colori"@it ;
+    rdfs:comment "The most distinct colors an image in this palette shows at once, e.g. 16 for the PC-98 palette."@en ;
+    rdfs:comment "Il numero massimo di colori distinti che un'immagine in questa palette mostra insieme, per esempio 16 per la palette PC-98."@it .
+
+vibe:harmony a owl:DatatypeProperty ;
+    rdfs:domain vibe:ColorPalette ;
+    rdfs:range xsd:string ;
+    rdfs:label "harmony"@en , "armonia"@it ;
+    rdfs:comment "How the colors of the palette relate to each other, e.g. monochrome (one hue) or dissonant (clashing hues)."@en ;
+    rdfs:comment "Come si relazionano i colori della palette, per esempio monochrome (una sola tinta) o dissonant (tinte in contrasto)."@it .

@@ -1,0 +1,167 @@
+{
+ "M1_cited_features_linked_to_the_aesthetic": {
+  "all": 0.223,
+  "clip": 0.154,
+  "colour": 0.0,
+  "owlv2": 0.237
+ },
+ "S0_cited_concepts": {
+  "rows": 1572,
+  "linked_to_the_aesthetic": 1.0,
+  "contribution_matches_the_song_values": 1.0
+ },
+ "ablation": {
+  "M1 | all cited": {
+   "items": 588,
+   "rank_worse": 0.993,
+   "median_rank_before": 1.0,
+   "median_rank_after": 311.0,
+   "mean_score_change": -0.2672
+  },
+  "M1 | first cited": {
+   "items": 588,
+   "rank_worse": 0.939,
+   "median_rank_before": 1.0,
+   "median_rank_after": 88.5,
+   "mean_score_change": -0.1887
+  },
+  "M1 | one not cited": {
+   "items": 588,
+   "rank_worse": 0.029,
+   "median_rank_before": 1.0,
+   "median_rank_after": 1.0,
+   "mean_score_change": 0.0025
+  },
+  "M1 part of M3 | all cited": {
+   "items": 588,
+   "rank_worse": 0.869,
+   "median_rank_before": 109.0,
+   "median_rank_after": 410.5,
+   "mean_score_change": -0.1026
+  },
+  "M1 part of M3 | first cited": {
+   "items": 588,
+   "rank_worse": 0.764,
+   "median_rank_before": 109.0,
+   "median_rank_after": 242.0,
+   "mean_score_change": -0.0487
+  },
+  "M1 part of M3 | one not cited": {
+   "items": 588,
+   "rank_worse": 0.219,
+   "median_rank_before": 109.0,
+   "median_rank_after": 105.0,
+   "mean_score_change": 0.0001
+  },
+  "M3 | all cited": {
+   "items": 588,
+   "rank_worse": 0.398,
+   "median_rank_before": 1.0,
+   "median_rank_after": 1.0,
+   "mean_score_change": -0.2368
+  },
+  "M3 | first cited": {
+   "items": 588,
+   "rank_worse": 0.253,
+   "median_rank_before": 1.0,
+   "median_rank_after": 1.0,
+   "mean_score_change": -0.1241
+  },
+  "M3 | one not cited": {
+   "items": 588,
+   "rank_worse": 0.01,
+   "median_rank_before": 1.0,
+   "median_rank_after": 1.0,
+   "mean_score_change": 0.0024
+  },
+  "S0 | all cited": {
+   "items": 369,
+   "rank_worse": 1.0,
+   "median_rank_before": 1.0,
+   "median_rank_after": 126.0,
+   "mean_score_change": -0.6082
+  },
+  "S0 | first cited": {
+   "items": 369,
+   "rank_worse": 1.0,
+   "median_rank_before": 1.0,
+   "median_rank_after": 112.0,
+   "mean_score_change": -0.5593
+  },
+  "S0 | one not cited": {
+   "items": 369,
+   "rank_worse": 0.011,
+   "median_rank_before": 1.0,
+   "median_rank_after": 1.0,
+   "mean_score_change": -0.0003
+  },
+  "S0 part of S3 | all cited": {
+   "items": 368,
+   "rank_worse": 0.97,
+   "median_rank_before": 61.5,
+   "median_rank_after": 160.5,
+   "mean_score_change": -0.1995
+  },
+  "S0 part of S3 | first cited": {
+   "items": 368,
+   "rank_worse": 0.899,
+   "median_rank_before": 61.5,
+   "median_rank_after": 111.5,
+   "mean_score_change": -0.1225
+  },
+  "S0 part of S3 | one not cited": {
+   "items": 368,
+   "rank_worse": 0.253,
+   "median_rank_before": 61.5,
+   "median_rank_after": 58.5,
+   "mean_score_change": 0.0106
+  },
+  "S3 | all cited": {
+   "items": 368,
+   "rank_worse": 0.253,
+   "median_rank_before": 1.0,
+   "median_rank_after": 1.0,
+   "mean_score_change": -0.0781
+  },
+  "S3 | first cited": {
+   "items": 368,
+   "rank_worse": 0.19,
+   "median_rank_before": 1.0,
+   "median_rank_after": 1.0,
+   "mean_score_change": -0.0498
+  },
+  "S3 | one not cited": {
+   "items": 368,
+   "rank_worse": 0.011,
+   "median_rank_before": 1.0,
+   "median_rank_after": 1.0,
+   "mean_score_change": 0.0048
+  }
+ },
+ "retrieval_share_of_cosine_explained_by_top_5_shared_aesthetics": {
+  "combined_profiles | arena_test->songs": 0.06,
+  "combined_profiles | commons_test->songs": 0.061,
+  "combined_profiles | songs->arena_test": 0.04,
+  "combined_profiles | songs->commons_test": 0.042,
+  "graph_pair_profiles | arena_test->songs": 0.414,
+  "graph_pair_profiles | commons_test->songs": 0.389,
+  "graph_pair_profiles | songs->arena_test": 0.109,
+  "graph_pair_profiles | songs->commons_test": 0.109,
+  "graph_profiles | arena_test->songs": 0.055,
+  "graph_profiles | commons_test->songs": 0.058,
+  "graph_profiles | songs->arena_test": 0.044,
+  "graph_profiles | songs->commons_test": 0.046,
+  "linear_profiles | arena_test->songs": 0.962,
+  "linear_profiles | commons_test->songs": 0.989,
+  "linear_profiles | songs->arena_test": 0.985,
+  "linear_profiles | songs->commons_test": 0.99,
+  "text_pair_profiles | arena_test->songs": 0.265,
+  "text_pair_profiles | commons_test->songs": 0.274,
+  "text_pair_profiles | songs->arena_test": 0.17,
+  "text_pair_profiles | songs->commons_test": 0.192,
+  "text_profiles | arena_test->songs": 0.083,
+  "text_profiles | commons_test->songs": 0.081,
+  "text_profiles | songs->arena_test": 0.076,
+  "text_profiles | songs->commons_test": 0.077
+ }
+}

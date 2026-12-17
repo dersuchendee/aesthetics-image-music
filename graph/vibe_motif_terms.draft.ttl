@@ -1,0 +1,20 @@
+# DRAFT, for review: motif terms for the Vibe Ontology (2026-11-20).
+# Goes with graph/motif_list.py, data/kg/motif_review.xlsx and step 8 of graph/clean_kg.py.
+#
+# vibe:Motif is "a recurrent and recognizable element (visual, conceptual, or stylistic)". The image methods
+# need to know which motifs can be seen, so every motif of the KG gets vibe:isVisible true or false, from the
+# checked list (decided 20 November 2026: a datatype property, not a subclass).
+# Food items (vibe:FoodItem, not a vibe:Motif) are all visible and do not get it.
+# Labels in English and Italian; nl, ru and ja are still to add, as for the other terms.
+
+@prefix vibe: <https://w3id.org/vibe-ontology/> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+
+vibe:isVisible a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:domain vibe:Motif ;
+    rdfs:range xsd:boolean ;
+    rdfs:label "is visible"@en , "è visibile"@it ;
+    rdfs:comment "Whether a Motif can be seen in a still image: an object, material, setting, visual pattern, or visible text or symbol (true), or only conceptual or stylistic, such as nostalgia, irony or a political idea (false). A motif that is not visible can still be evoked by combinations of visible elements."@en ;
+    rdfs:comment "Indica se un Motivo si può vedere in un'immagine fissa: un oggetto, un materiale, un ambiente, un pattern visivo, oppure un testo o un simbolo visibile (true), o se è solo concettuale o stilistico, come la nostalgia, l'ironia o un'idea politica (false). Un motivo non visibile può comunque essere evocato da combinazioni di elementi visibili."@it .
