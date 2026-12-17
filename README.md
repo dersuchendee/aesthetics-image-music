@@ -69,6 +69,8 @@ All weights and hyperparameters are chosen on the validation sets; every graph m
 
 ## Data sources and licences
 
+The code is released under the MIT licence (`LICENSE`). The data keep the licences of their sources:
+
 - Aesthetics Knowledge Graph and Aesthetics Wiki text: the wiki's text is CC BY-SA; quotes in
   `data/music/wiki_sound_links.csv` and descriptions in the graph keep that licence.
 - Wikimedia Commons and Flickr images: each file's own licence, listed in the manifests (not redistributed here).
